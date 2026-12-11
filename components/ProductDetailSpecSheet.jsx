@@ -7,12 +7,14 @@ function SpecRow({ spec }) {
   )
 }
 
-export default function ProductDetailSpecSheet({ specs = [] }) {
+export default function ProductDetailSpecSheet({ specs = [], className = '' }) {
   const specList = Array.isArray(specs) ? specs.filter((s) => s?.value && String(s.value).trim() !== '') : []
   if (!specList.length) return null
 
   return (
-    <div className="product-detail-spec-sheet border-t border-[var(--dark-border)] pt-5 sm:pt-6">
+    <div
+      className={`product-detail-spec-sheet border-t border-[var(--dark-border)] pt-5 sm:pt-6 ${className}`.trim()}
+    >
       <p className="mb-3 text-[10px] font-semibold uppercase tracking-[0.18em] text-[var(--dark-muted)] sm:mb-3.5">
         Ficha técnica
       </p>

@@ -1,0 +1,147 @@
+/* Placeholder footer (evita salto de 12rem al hidratar) */
+.site-footer-skeleton {
+  min-height: 8rem;
+}
+
+/**
+ * Ritmo vertical móvil (≤767px) — sensación app premium.
+ * Una sola escala de espacio; overrides por tipo de página.
+ */
+@media (max-width: 767px) {
+  :root {
+    --mobile-section-gap: 1.125rem;
+    --app-mobile-page-pad-y: 0.75rem;
+    --app-mobile-block-gap: 1rem;
+    --app-mobile-stack-gap: 0.75rem;
+    --app-mobile-tight-gap: 0.5rem;
+  }
+
+  /* ── Main shell: reserva inferior según contexto ── */
+  body.page-home main {
+    padding-bottom: max(1rem, env(safe-area-inset-bottom, 0px));
+  }
+
+  body.page-catalog main,
+  body.page-favoritos main,
+  body.page-legal main {
+    padding-bottom: max(3.25rem, calc(2.5rem + env(safe-area-inset-bottom, 0px))) !important;
+  }
+
+  body.page-product main {
+    padding-bottom: max(0.75rem, env(safe-area-inset-bottom, 0px)) !important;
+  }
+
+  body.page-product.pdp-sticky-cta-visible main {
+    padding-bottom: max(0.5rem, env(safe-area-inset-bottom, 0px)) !important;
+  }
+
+  /* Sin animaciones de entrada en rutas de conversión (menos saltos de layout) */
+  body.page-product .motion-reveal,
+  body.page-catalog .motion-reveal,
+  body.page-favoritos .motion-reveal {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  body.page-product .product-cta-entrance {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  /* ── Home ── */
+  body.page-home #seleccion-destacada {
+    padding-top: var(--mobile-space-lg) !important;
+    padding-bottom: var(--app-mobile-tight-gap) !important;
+  }
+
+  body.page-home .home-below-hero-band {
+    padding-top: var(--app-mobile-page-pad-y) !important;
+  }
+
+  body.page-home #about-section,
+  body.page-home #faq-section {
+    padding-top: var(--app-mobile-block-gap);
+    padding-bottom: var(--app-mobile-block-gap);
+  }
+
+  /* ── Catálogo / favoritos / legal ── */
+  body.page-catalog .m-page,
+  body.page-favoritos .m-page,
+  body.page-legal .m-page {
+    padding-top: var(--app-mobile-page-pad-y);
+    padding-bottom: var(--app-mobile-block-gap);
+  }
+
+  /* ── PDP ── */
+  body.page-product .product-detail-layout__crumb,
+  body.page-product .product-detail-layout__cta,
+  body.page-product .product-detail-layout__info {
+    padding-left: var(--mobile-gutter);
+    padding-right: var(--mobile-gutter);
+  }
+
+  body.page-product .pdp-mobile-purchase {
+    display: flex;
+    flex-direction: column;
+    gap: var(--app-mobile-stack-gap);
+    margin-top: var(--pdp-mobile-block-gap) !important;
+  }
+
+  body.page-product .pdp-mobile-purchase > * {
+    margin-top: 0 !important;
+  }
+
+  body.page-product #pdp-primary-block {
+    display: flex;
+    flex-direction: column;
+    gap: var(--pdp-mobile-primary-gap);
+  }
+
+  body.page-product #pdp-primary-block > * {
+    margin-top: 0 !important;
+  }
+
+  body.page-product .product-detail-spec-sheet {
+    margin-top: 0 !important;
+    padding-top: var(--app-mobile-stack-gap) !important;
+    border-top-color: rgba(255, 255, 255, 0.08);
+  }
+
+  body.page-product .product-detail-spec-sheet > p:first-child {
+    margin-bottom: 0.625rem !important;
+  }
+
+  body.page-product .product-detail-layout__info {
+    margin-top: var(--pdp-mobile-block-gap) !important;
+  }
+
+  body.page-product .product-detail-info-panel {
+    gap: var(--app-mobile-stack-gap) !important;
+  }
+
+  body.page-product .pdp-related-section {
+    padding-top: var(--pdp-mobile-related-gap) !important;
+    padding-bottom: var(--app-mobile-tight-gap) !important;
+  }
+
+  body.page-product .site-footer {
+    margin-top: 0 !important;
+  }
+
+  body.page-product .site-footer--slim-mobile .site-footer__main {
+    gap: 1rem !important;
+  }
+
+  /* Footer placeholder mientras carga (SiteShell) */
+  .site-footer-skeleton {
+    min-height: 6rem;
+  }
+
+  body.page-product .site-footer-skeleton,
+  body.page-catalog .site-footer-skeleton,
+  body.page-favoritos .site-footer-skeleton {
+    min-height: 4rem;
+  }
+}

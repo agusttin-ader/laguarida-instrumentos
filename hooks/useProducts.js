@@ -1,6 +1,6 @@
 "use client"
 
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
 import normalizeProduct from '../lib/utils/normalizeProduct'
 
 const CACHE_TTL_MS = 10 * 60 * 1000 // 10 min — menos requests al API / Supabase entre visitas
@@ -98,6 +98,13 @@ export function useProducts(options = {}) {
     }
   }, [shuffleCatalog, enabled])
 
+  const initialSeedKey = useMemo(() => {
+    if (!Array.isArray(initialProducts) || !initialProducts.length) return ''
+    return initialProducts
+      .map((p, i) => p?.id ?? p?.slug ?? i)
+      .join('|')
+  }, [initialProducts])
+
   useEffect(() => {
     if (!enabled) return
 
@@ -105,7 +112,11 @@ export function useProducts(options = {}) {
       const list = shuffleCatalog ? weeklyRotateCatalog(initialProducts) : initialProducts
       cache = { data: initialProducts, timestamp: Date.now() }
       setProducts((prev) => {
-        if (!shuffleCatalog && prev.length > 0) return prev
+        if (prev.length === list.length) {
+          const prevKey = prev.map((p, i) => p?.id ?? p?.slug ?? i).join('|')
+          const nextKey = list.map((p, i) => p?.id ?? p?.slug ?? i).join('|')
+          if (prevKey === nextKey) return prev
+        }
         return list
       })
       setLoading(false)
@@ -147,7 +158,7 @@ export function useProducts(options = {}) {
       })
 
     return () => { cancelled = true }
-  }, [shuffleCatalog, enabled, initialProducts])
+  }, [shuffleCatalog, enabled, initialSeedKey])
 
   return { products: products ?? [], loading, error, refetch }
 }

@@ -7,23 +7,23 @@ export default function CatalogoError({ reset }) {
   const shellClass = `${layoutShellClassName} mobile-gutter-x sm:px-5 md:px-8 lg:px-10 py-10`
 
   return (
-    <div className={`${shellClass} min-h-[60vh] flex flex-col items-center justify-center text-center`}>
-      <p className="text-accent-gold text-[10px] font-semibold uppercase tracking-[0.2em]">
-        Catálogo
-      </p>
-      <h1 className="mt-3 font-display text-2xl font-semibold text-[var(--dark-text-primary)] sm:text-3xl">
+    <div className={`${shellClass} m-page min-h-[60vh] flex flex-col items-center justify-center text-center`}>
+      <div className="m-surface m-surface--pad m-empty-state w-full max-w-md">
+      <p className="section-kicker-minimal">Catálogo</p>
+      <h1 className="section-heading-editorial m-page-head__title mt-2">
         No pudimos cargar el catálogo
       </h1>
-      <p className="mt-3 max-w-md text-sm leading-relaxed text-[var(--dark-muted)] sm:text-base">
-        Puede ser un problema temporal de conexión o de caché del navegador. Probá recargar la página.
+      <p className="m-page-head__desc mx-auto max-w-sm">
+        Puede ser un problema temporal de conexión o de caché. Probá de nuevo.
       </p>
-      <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
+      <div className="mt-6 flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:justify-center sm:gap-3">
         <Button type="button" variant="gold" onClick={() => reset()}>
           Reintentar
         </Button>
         <Button href="/" variant="ghost-subtle">
           Volver al inicio
         </Button>
+      </div>
       </div>
     </div>
   )

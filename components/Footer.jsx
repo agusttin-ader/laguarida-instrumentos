@@ -16,7 +16,7 @@ import {
 } from './SocialIconButtons'
 import FadeInView from './motion/FadeInView'
 
-const COPYRIGHT_YEAR = new Date().getFullYear()
+const COPYRIGHT_YEAR = 2026
 const MAIL_HREF = 'mailto:leonardo_ruberti@hotmail.com'
 const DEV_CREDIT_URL = 'https://www.agustinaderdev.com/'
 
@@ -74,6 +74,14 @@ export default function Footer({ compact = false }) {
   const router = useRouter()
   const isHome = pathname === '/' || pathname === ''
   const isProductPage = typeof pathname === 'string' && /^\/guitars\/[^/]+$/u.test(pathname)
+  const slimFooterMobile =
+    !isHome &&
+    typeof pathname === 'string' &&
+    (isProductPage ||
+      /^\/catalogo(\/|$)/.test(pathname) ||
+      /^\/favoritos(\/|$)/.test(pathname) ||
+      pathname === '/privacidad' ||
+      pathname === '/terminos')
   const waHref = buildWaMeHref(WHATSAPP_DEFAULT_WEB_MESSAGE)
 
   const footerTop = compact
@@ -81,13 +89,13 @@ export default function Footer({ compact = false }) {
     : isHome
       ? 'mt-0 md:mt-10'
       : isProductPage
-        ? 'mt-4 md:mt-12'
+        ? 'mt-2 max-md:mt-2 md:mt-12'
         : 'mt-10 md:mt-14'
 
   const shellPad = compact
     ? 'py-4 md:py-3'
     : isProductPage
-      ? 'py-8 sm:py-10 max-md:pb-[max(2.5rem,calc(6.5rem+env(safe-area-inset-bottom,0px)))]'
+      ? 'py-8 sm:py-10 max-md:pt-6 max-md:pb-[max(1rem,env(safe-area-inset-bottom,0px))]'
       : 'py-8 max-md:pt-6 max-md:pb-[max(2rem,calc(4.5rem+env(safe-area-inset-bottom,0px)))] sm:py-12'
 
   const handleHome = useCallback(
@@ -159,7 +167,11 @@ export default function Footer({ compact = false }) {
   }
 
   return (
-    <footer className={`site-footer ${footerTop} overflow-x-hidden border-0 bg-[var(--dark-bg-surface)]`}>
+    <footer
+      className={`site-footer ${footerTop} overflow-x-hidden border-0 bg-[var(--dark-bg-surface)]${
+        slimFooterMobile ? ' site-footer--slim-mobile' : ''
+      }`}
+    >
       <div className="footer-accent-rule" aria-hidden />
       <div className={`site-footer__inner ${layoutShellClassName} mobile-gutter-x sm:px-5 md:px-8 lg:px-10 min-[1920px]:px-12 ${shellPad}`}>
         {compact ? (
@@ -208,7 +220,7 @@ export default function Footer({ compact = false }) {
                 <SocialIconButtons className="site-footer__social mt-6 flex items-center gap-3" iconSize={18} />
               </div>
 
-              <div className="grid grid-cols-2 gap-8 md:contents">
+              <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 md:contents">
               <nav className="site-footer__nav md:col-span-3 lg:col-span-2" aria-label="Explorar el sitio">
                 <p className={footerKickerClass}>Explorar</p>
                 <ul className="flex flex-col gap-3">

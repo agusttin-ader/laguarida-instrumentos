@@ -874,10 +874,20 @@ header.site-header-bar.header-scroll-hidden {
   opacity: 0.95;
 }
 
+.catalog-brand-header__logo--compact {
+  height: 1.65rem;
+  max-width: 7.5rem;
+}
+
 @media (min-width: 640px) {
   .catalog-brand-header__logo {
     height: 4rem;
     max-width: 16rem;
+  }
+
+  .catalog-brand-header__logo--compact {
+    height: 3.5rem;
+    max-width: 14rem;
   }
 }
 

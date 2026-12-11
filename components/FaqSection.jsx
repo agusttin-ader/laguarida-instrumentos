@@ -81,12 +81,14 @@ export default function FaqSection() {
       aria-labelledby="faq-heading"
     >
       <div className="w-full pt-1 max-md:pt-0 sm:pt-3 md:pt-4 lg:pt-5 pb-2 max-md:pb-0 sm:pb-4 md:pb-5 lg:pb-6">
-        <p className="section-kicker-minimal section-underline-ocre mb-2 sm:mb-3">
-          Preguntas frecuentes
-        </p>
-        <h2 id="faq-heading" className="section-heading-editorial mb-3 sm:mb-4 md:mb-5">
-          Envíos, pagos, permutas y más
-        </h2>
+        <div className="m-page-head max-md:mb-4 md:contents">
+          <p className="section-kicker-minimal section-underline-ocre mb-2 sm:mb-3 md:mb-2">
+            Preguntas frecuentes
+          </p>
+          <h2 id="faq-heading" className="section-heading-editorial m-page-head__title mb-3 sm:mb-4 md:mb-5">
+            Envíos, pagos, permutas y más
+          </h2>
+        </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-8 lg:gap-12 items-start">
           <div className="lg:col-span-2 order-1 divide-y divide-white/[0.08] border-t border-white/[0.08]">
@@ -126,7 +128,7 @@ export default function FaqSection() {
             })}
           </div>
 
-          <aside className="order-2 mt-2 pt-6 border-t border-white/[0.08] sm:mt-0 sm:pt-0 sm:border-t-0 lg:sticky lg:top-24 lg:col-span-1 lg:pl-8 lg:border-l lg:border-white/[0.08]">
+          <aside className="order-2 hidden md:block lg:sticky lg:top-24 lg:col-span-1 lg:pl-8 lg:border-l lg:border-white/[0.08]">
             <p className="section-kicker-minimal mb-2">Contacto</p>
             <h3 className="mb-3 text-lg font-semibold tracking-tight text-[var(--dark-text-primary)] md:mb-4 md:text-xl">
               Contacto rápido
@@ -155,11 +157,13 @@ export default function FaqSection() {
             <SocialIconButtons className="flex items-center gap-3" />
           </aside>
         </div>
-        <div className="mt-3 sm:mt-5 md:mt-6 flex justify-center">
-          <Button href="/" onClick={handleVolverAlHome} variant="pill-light" size="full" className="max-w-[280px] sm:max-w-none sm:w-auto">
-            Volver al home
-          </Button>
-        </div>
+        {pathname !== '/' && pathname !== '' ? (
+          <div className="mt-3 sm:mt-5 md:mt-6 flex justify-center">
+            <Button href="/" onClick={handleVolverAlHome} variant="pill-light" size="full" className="max-w-[280px] sm:max-w-none sm:w-auto">
+              Volver al home
+            </Button>
+          </div>
+        ) : null}
       </div>
     </section>
   )

@@ -7,6 +7,7 @@ import { useFavorites } from '../../../components/ProductShareAndFavorite'
 import { useProducts } from '../../../hooks/useProducts'
 import { useSoftEnterAfterSlowLoad } from '../../../hooks/useSoftEnterAfterSlowLoad'
 import FadeInView from '../../../components/motion/FadeInView'
+import MobilePageHeader from '../../../components/MobilePageHeader'
 import ProductGridMotion from '../../../components/motion/ProductGridMotion'
 import { SITE_MARK_SRC } from '../../../lib/branding/logo'
 
@@ -24,17 +25,17 @@ export default function FavoritosPage() {
   const softGridEnter = useSoftEnterAfterSlowLoad(favoritesGridLoading, 300)
 
   return (
-    <div className="container-tight favoritos-page pt-6 max-md:pt-5 sm:pt-14 pb-6 max-md:pb-5 md:pb-12">
-      <FadeInView as="header" className="mb-5 max-md:mb-4 md:mb-8">
-        <p className="section-kicker-minimal">Tu selección</p>
-        <h1 className="section-heading-editorial mt-1.5 max-md:text-[1.5rem]">
-          Favoritos
-        </h1>
-        <p className="mt-2 text-sm text-[var(--dark-muted)]">
-          {slugs.length === 0
-            ? 'Aún no tenés productos guardados. Agregá desde la ficha de cada producto haciendo click en el corazón.'
-            : `${slugs.length} ${slugs.length === 1 ? 'producto' : 'productos'} guardado${slugs.length === 1 ? '' : 's'} en este dispositivo.`}
-        </p>
+    <div className="container-tight favoritos-page m-page pt-4 max-md:pt-3 sm:pt-14 pb-6 max-md:pb-5 md:pb-12">
+      <FadeInView as="div" className="max-md:mb-0 md:mb-8">
+        <MobilePageHeader
+          eyebrow="Tu selección"
+          title="Favoritos"
+          description={
+            slugs.length === 0
+              ? 'Guardá instrumentos con el corazón en cada ficha.'
+              : `${slugs.length} ${slugs.length === 1 ? 'producto' : 'productos'} en este dispositivo.`
+          }
+        />
       </FadeInView>
 
       {loading && slugs.length > 0 ? (
@@ -43,7 +44,7 @@ export default function FavoritosPage() {
           <p className="text-sm text-[var(--dark-muted)]">Cargando productos…</p>
         </div>
       ) : products.length === 0 ? (
-        <div className="rounded-2xl border border-[var(--dark-border)] bg-[var(--dark-bg-card)] p-7 sm:p-10 text-center">
+        <div className="m-surface m-surface--pad m-empty-state">
           <div className="product-card-image-fallback mx-auto flex h-16 w-16 items-center justify-center opacity-50" aria-hidden>
             <img
               src={SITE_MARK_SRC}
@@ -64,7 +65,9 @@ export default function FavoritosPage() {
           {products.map((item, idx) => (
             <div
               key={item.id || item.slug}
-              className="home-grid-product-cell min-w-0 max-md:h-auto md:h-full [content-visibility:auto] [contain-intrinsic-size:auto_18rem] md:[contain-intrinsic-size:auto_28rem]"
+              className={`home-grid-product-cell min-w-0 max-md:h-auto md:h-full [contain-intrinsic-size:auto_18rem] md:[contain-intrinsic-size:auto_28rem] ${
+                idx < 2 ? 'home-grid-product-cell--above-fold' : ''
+              }`}
               style={{ '--enter-i': idx }}
             >
               <ProductCard item={item} maxGalleryImages={1} />

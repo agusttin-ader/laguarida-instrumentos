@@ -7,7 +7,7 @@ import PageTransition from './motion/PageTransition'
 import SiteShellPathEffects from './site/SiteShellPathEffects'
 
 const Footer = dynamic(() => import('./Footer'), {
-  loading: () => <div className="min-h-[12rem] w-full shrink-0" aria-hidden />,
+  loading: () => <div className="site-footer-skeleton w-full shrink-0" aria-hidden />,
 })
 
 const WhatsAppFloatButton = dynamic(() => import('./WhatsAppFloatButton'), { ssr: false })
@@ -23,9 +23,13 @@ export default function SiteShell({ children }) {
   }
 
   const isHome = pathname === '/' || pathname === ''
+  const isProductPage =
+    typeof pathname === 'string' && /^\/guitars\/[^/]+$/u.test(pathname)
   const mainTopPad = !isHome ? 'md:pt-0' : 'pt-0'
 
-  const mainMobileBottomPad = 'max-md:pb-[max(3.5rem,calc(2.75rem+env(safe-area-inset-bottom)))]'
+  const mainMobileBottomPad = isProductPage
+    ? 'max-md:pb-[max(0.75rem,env(safe-area-inset-bottom))]'
+    : 'max-md:pb-[max(3.5rem,calc(2.75rem+env(safe-area-inset-bottom)))]'
 
   return (
     <>

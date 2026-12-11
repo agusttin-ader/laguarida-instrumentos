@@ -952,11 +952,10 @@ section {
 }
 
 @media (max-width: 767px) {
-  section:not(.home-hero-section):not(.product-detail-hero-section) {
-    padding-top: var(--mobile-section-gap);
-    padding-bottom: var(--mobile-section-gap);
+  section:not(.home-hero-section):not(.product-detail-hero-section):not(.pdp-related-section):not(#about-section):not(#faq-section) {
+    padding-top: var(--mobile-space-md);
+    padding-bottom: var(--mobile-space-md);
   }
-
 }
 
 /* Container: aligned with layoutShellClassName */

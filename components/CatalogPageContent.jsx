@@ -25,8 +25,8 @@ import {
 
 function CatalogIntro({ filteredCount, loading, filtersActive }) {
   return (
-    <div className="catalog-page-header__intro">
-      <nav aria-label="Breadcrumb" className="mb-2 max-md:mb-1.5 text-xs text-[var(--dark-muted)] sm:text-sm">
+    <div className="catalog-page-header__intro m-page-head max-md:border-none">
+      <nav aria-label="Breadcrumb" className="mb-2 max-md:mb-1.5 hidden text-xs text-[var(--dark-muted)] sm:block sm:text-sm">
         <ol className="flex flex-wrap items-center gap-1.5">
           <li>
             <Link
@@ -60,7 +60,7 @@ function CatalogIntro({ filteredCount, loading, filtersActive }) {
           ) : null}
         </p>
       ) : null}
-      <p className="mt-1 text-sm leading-relaxed text-[var(--dark-muted)] sm:text-[0.9375rem]">
+      <p className="mt-1 hidden text-sm leading-relaxed text-[var(--dark-muted)] md:block sm:text-[0.9375rem]">
         Explorá por marca y filtrá por tipo o precio.
       </p>
     </div>
@@ -93,7 +93,7 @@ export default function CatalogPageContent({
 
   if (catalogBrand) {
     return (
-      <div className={`${shellClass} catalog-page catalog-page--brand min-h-screen`}>
+      <div className={`${shellClass} catalog-page catalog-page--brand m-page min-h-0 md:min-h-screen`}>
         <FadeInView variant="fade-up">
           <CatalogBrandView
             brand={catalogBrand}
@@ -108,8 +108,8 @@ export default function CatalogPageContent({
   }
 
   return (
-    <div className={`${shellClass} catalog-page catalog-page--all`}>
-      <FadeInView as="div" variant="fade-up" className="md:hidden mb-3">
+    <div className={`${shellClass} catalog-page catalog-page--all m-page`}>
+      <FadeInView as="div" variant="fade-up" className="catalog-page-header-mobile md:hidden mb-2">
         <CatalogIntro
           filteredCount={filteredProducts.length}
           loading={loading}
@@ -148,15 +148,26 @@ export default function CatalogPageContent({
         </div>
 
         <div className="catalog-layout-grid__main min-w-0">
-          <CatalogMobileBrandChips brandList={brandList} filters={filters} />
+          <div className="catalog-mobile-toolbar md:hidden">
+            <CatalogMobileBrandChips brandList={brandList} filters={filters} />
+            <CatalogFiltersPanel
+              marcaParam={marcaParam}
+              modeloParam={modeloParam}
+              filters={filters}
+              showBrandSelect
+              className="catalog-mobile-toolbar__filters mb-0"
+            />
+          </div>
 
-          <CatalogFiltersPanel
-            marcaParam={marcaParam}
-            modeloParam={modeloParam}
-            filters={filters}
-            showBrandSelect
-            className="mb-5 max-md:mb-4 md:mb-6"
-          />
+          <div className="hidden md:block">
+            <CatalogFiltersPanel
+              marcaParam={marcaParam}
+              modeloParam={modeloParam}
+              filters={filters}
+              showBrandSelect
+              className="mb-5 md:mb-6"
+            />
+          </div>
 
           {!loading && filteredProducts.length === 0 && filtersActive ? (
             <CatalogEmptyFiltered
@@ -166,6 +177,7 @@ export default function CatalogPageContent({
           ) : (
             <ProductGrid
               items={filteredProducts}
+              filters={filters}
               parentLoading={loading}
               priorityFirstCard
               priorityFirstCount={1}

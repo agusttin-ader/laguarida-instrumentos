@@ -1,0 +1,3 @@
+/* Tienda: estilos compartidos en catálogo, PDP y favoritos */
+@import './commerce.css';
+@import './toast.css';

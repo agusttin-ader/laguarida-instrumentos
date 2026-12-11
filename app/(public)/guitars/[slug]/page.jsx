@@ -19,7 +19,7 @@ import ProductDescriptionMarkdown from '../../../../components/ProductDescriptio
 import ProductDetailLogoMark from '../../../../components/ProductDetailLogoMark'
 import Button from '../../../../components/Button'
 import {
-  getProductIntroTitle,
+  getProductDisplayTitle,
   resolveProductBrandLogo,
 } from '../../../../lib/catalog/resolveProductBrandLogo'
 import { productIsCustomShopGuitar } from '../../../../lib/catalog/catalogTaxonomy'
@@ -311,7 +311,7 @@ export default async function GuitarPage({ params }) {
   const categoryLabel = brandLogo
     ? modelLabel
     : ([product.brand, product.model].filter(Boolean).join(' · ') || 'Premium guitars')
-  const introTitle = getProductIntroTitle(product, headerLogo)
+  const introTitle = getProductDisplayTitle(product, headerLogo)
   const desktopBrandLabel = product.brand || categoryLabel || null
   const modelValue = product.model || 'N/A'
   const woodValue = Array.isArray(product.wood) ? product.wood.join(', ') : (product.wood || 'N/A')
@@ -424,7 +424,7 @@ export default async function GuitarPage({ params }) {
   const priceLabel = product.price ? formatPriceDisplay(product.price) : null
 
   return (
-    <div className="product-detail-page min-h-screen w-full min-w-0 max-md:overflow-x-clip">
+    <div className="product-detail-page min-h-0 md:min-h-screen w-full min-w-0 max-md:overflow-x-clip">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
 
@@ -437,14 +437,14 @@ export default async function GuitarPage({ params }) {
               ) : null}
               <h1
                 className={`product-detail-title product-detail-intro__title m-0 leading-[1.08] font-bold text-[var(--dark-text-primary)] tracking-tight text-left ${
-                  headerLogo ? 'product-detail-title--with-logo mt-2 sm:mt-3' : 'mt-0'
+                  headerLogo ? 'product-detail-title--with-logo sm:mt-3' : 'mt-0'
                 }`}
               >
                 {introTitle}
               </h1>
             </header>
 
-            <nav aria-label="Breadcrumb" className="product-detail-breadcrumb-wrap mt-2 md:mt-3 lg:mt-3">
+            <nav aria-label="Breadcrumb" className="product-detail-breadcrumb-wrap md:mt-3 lg:mt-3">
               <ol className="product-detail-breadcrumb flex flex-wrap items-center gap-1.5 text-[12px] max-md:text-[13px] sm:text-[14px] md:text-[15px] xl:text-base text-[var(--dark-muted)]">
                 <li><a href="/" className="hover:text-[var(--dark-text-primary)] transition-colors">Inicio</a></li>
                 <li aria-hidden className="opacity-50">/</li>
@@ -465,26 +465,13 @@ export default async function GuitarPage({ params }) {
             />
           </div>
 
-          {/* Panel compra sticky: debajo de galería full-width, columna derecha junto a la descripción */}
-          <div className="product-detail-layout__buy hidden min-w-0 lg:block">
-            <ProductDesktopPurchasePanel
-              brandLabel={headerLogo ? null : desktopBrandLabel}
-              headerLogo={headerLogo}
-              title={introTitle}
-              priceLabel={priceLabel}
-              consultHref={consultHref}
-              productName={product.name}
-              slug={slug}
-              productUrl={productUrl}
-            />
-          </div>
-
           {/* CTA + confianza + ficha: mobile/tablet */}
           <FadeInView
-            className="product-detail-layout__cta product-detail-primary-block mt-5 max-md:mt-3 min-w-0 space-y-4 max-md:space-y-3 sm:mt-10 sm:space-y-6 md:mt-12 scroll-mt-[calc(var(--site-header-h,3.25rem)+0.75rem)] lg:hidden"
-            delay={0.04}
+            disabled
+            className="product-detail-layout__cta pdp-mobile-purchase product-detail-primary-block mt-5 min-w-0 sm:mt-10 md:mt-12 scroll-mt-[calc(var(--site-header-h,3.25rem)+0.75rem)] lg:hidden"
+            delay={0}
           >
-            <div id="pdp-primary-block" className="space-y-4 max-md:space-y-3 sm:space-y-5">
+            <div id="pdp-primary-block" className="max-md:space-y-0 sm:space-y-5">
               {priceLabel ? (
                 <p className="price-highlight product-detail-price text-2xl font-bold tracking-tight sm:text-[30px] md:text-[32px] lg:hidden">
                   {priceLabel}
@@ -508,10 +495,10 @@ export default async function GuitarPage({ params }) {
               </ProductPageCTA>
             </div>
 
-            {hasFicha ? <ProductDetailSpecSheet specs={productSpecRows} /> : null}
+            {hasFicha ? <ProductDetailSpecSheet specs={productSpecRows} className="max-md:pt-3" /> : null}
           </FadeInView>
 
-          <FadeInView className="product-detail-layout__info mt-5 max-md:mt-4 min-w-0 sm:mt-10 md:mt-12 lg:mt-10" delay={0.08}>
+          <FadeInView disabled className="product-detail-layout__info mt-5 min-w-0 sm:mt-10 md:mt-12 lg:mt-10" delay={0}>
             <ProductDetailInfoPanel highlights={product.highlights}>
               <div className="product-detail-desc-stack">
                 {descriptionUseMarkdown ? (
@@ -544,11 +531,30 @@ export default async function GuitarPage({ params }) {
               </div>
             ) : null}
           </FadeInView>
+
+          {/* Panel compra sticky desktop */}
+          <div className="product-detail-layout__buy hidden min-w-0 lg:block">
+            <ProductDesktopPurchasePanel
+              brandLabel={headerLogo ? null : desktopBrandLabel}
+              headerLogo={headerLogo}
+              title={introTitle}
+              priceLabel={priceLabel}
+              consultHref={consultHref}
+              productName={product.name}
+              slug={slug}
+              productUrl={productUrl}
+            />
+          </div>
         </div>
       </section>
 
       {relatedProducts && relatedProducts.length > 0 && (
-        <FadeInView as="section" className="container-tight mt-5 max-md:mt-4 sm:mt-12 md:mt-16 lg:mt-16 pb-0 max-md:pb-8 sm:pb-10 md:pb-16" aria-labelledby="related-heading">
+        <FadeInView
+          disabled
+          as="section"
+          className="pdp-related-section container-tight mt-5 sm:mt-12 md:mt-16 lg:mt-16 pb-0 max-md:pb-0 sm:pb-10 md:pb-16"
+          aria-labelledby="related-heading"
+        >
           <p className="section-kicker-minimal section-underline-ocre mb-1 max-md:mb-1 sm:mb-2">Recomendados</p>
           <h2 id="related-heading" className="section-heading-editorial mb-2.5 max-md:mb-2 sm:mb-6">También te puede interesar</h2>
           <RelatedProductsScroll products={relatedProducts} />

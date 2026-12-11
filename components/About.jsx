@@ -43,7 +43,7 @@ export default function About({ compactTop = false }) {
             </div>
 
             <aside className="md:sticky md:top-24">
-              <p className="text-lg italic leading-relaxed text-[var(--dark-text-secondary)] sm:text-[1.05rem] md:text-xl md:leading-[1.65]">
+              <p className="m-quote-card md:m-0 md:border-0 md:bg-transparent md:p-0 text-lg italic leading-relaxed text-[var(--dark-text-secondary)] sm:text-[1.05rem] md:text-xl md:leading-[1.65]">
                 Hecho por un músico, para músicos.
               </p>
             </aside>

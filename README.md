@@ -4,7 +4,8 @@ Landing / catálogo para instrumentos musicales (Next.js App Router + Tailwind).
 
 ## Stack
 
-- Next.js (App Router)
+- Next.js 16 (App Router, Turbopack en dev/build)
+- React 19
 - Tailwind CSS
 - Supabase (catálogo / storage cuando aplica)
 

@@ -3,6 +3,9 @@ import '../styles/tokens.css'
 import '../styles/globals.css'
 import '../styles/core.css'
 import '../styles/motion-site.css'
+import '../styles/mobile-experience.css'
+import '../styles/mobile-pages.css'
+import '../styles/mobile-app-rhythm.css'
 import '../styles/header.css'
 import React from 'react'
 import { GeistSans } from 'geist/font/sans'
@@ -123,6 +126,7 @@ export default function RootLayout({ children }) {
       className={`dark ${GeistSans.variable} ${displayFont.variable}`}
     >
       <head>
+        <script src="/legacy-sw-cleanup.js" />
         {supabaseOrigin && <link rel="preconnect" href={supabaseOrigin} />}
         {supabaseOrigin && <link rel="dns-prefetch" href={supabaseOrigin} />}
         <link rel="manifest" href="/manifest.json" />
@@ -136,7 +140,7 @@ export default function RootLayout({ children }) {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }} />
         <RootClientBoot />
         {children}
-        <Analytics />
+        {process.env.NODE_ENV === 'production' ? <Analytics /> : null}
       </body>
     </html>
   )

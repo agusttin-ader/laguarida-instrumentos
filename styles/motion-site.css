@@ -6,9 +6,30 @@
   --motion-ease: cubic-bezier(0.22, 1, 0.36, 1);
   --motion-ease-fluid: cubic-bezier(0.32, 0.72, 0, 1);
   --motion-ease-premium: cubic-bezier(0.16, 1, 0.3, 1);
-  --motion-duration-reveal: 380ms;
-  --motion-duration-grid: 280ms;
-  --motion-stagger-step: 34ms;
+  --motion-duration-reveal: 340ms;
+  --motion-duration-grid: 240ms;
+  --motion-stagger-step: 30ms;
+}
+
+@keyframes filter-grid-crossfade {
+  from {
+    opacity: 0.82;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.filter-grid-updating {
+  animation: filter-grid-crossfade var(--motion-fast) var(--motion-ease-fluid) both;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .filter-grid-updating {
+    animation: none !important;
+    pointer-events: auto;
+  }
 }
 
 /* Entrada de página (PageTransition) — sin animar secciones enteras duplicadas */

@@ -4,7 +4,7 @@ export default function CatalogoLoading() {
   const shellClass = `${layoutShellClassName} mobile-gutter-x sm:px-5 md:px-8 lg:px-10 py-5 max-md:py-4 sm:py-8 md:py-10 min-[1920px]:px-12`
 
   return (
-    <div className={`${shellClass} catalog-page catalog-page--all min-h-screen`}>
+    <div className={`${shellClass} catalog-page catalog-page--all m-page min-h-0 md:min-h-screen`}>
       <div className="mb-6 h-4 w-32 animate-pulse rounded bg-white/10" aria-hidden />
       <div className="mb-8 space-y-3" aria-hidden>
         <div className="h-3 w-40 animate-pulse rounded bg-white/10" />

@@ -161,7 +161,7 @@
 
 @media (max-width: 767px) {
   .pdp-mobile-sticky-bar {
-    --pdp-sticky-cta-h: 6.25rem;
+    --pdp-sticky-cta-h: 5.5rem;
     display: block;
     position: fixed;
     left: 0;

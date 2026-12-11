@@ -10,6 +10,7 @@ import {
   getProductDisplayTitle,
   resolveProductBrandLogo,
 } from '../lib/catalog/resolveProductBrandLogo'
+import { getProductViewCtaLabel, getProductViewLinkAriaLabel } from '../lib/catalog/productViewCtaLabel'
 import ImageWithSkeleton from './ImageWithSkeleton'
 import ProductGridMotion from './motion/ProductGridMotion'
 import imageService from '../lib/utils/imageService'

@@ -1,6 +1,5 @@
 import { absoluteUrl } from '../../../lib/siteUrl'
-import '../../../styles/commerce.css'
-import '../../../styles/toast.css'
+import '../../../styles/store-shell.css'
 import StoreInteractionProviders from '../../../components/StoreInteractionProviders'
 
 export const metadata = {

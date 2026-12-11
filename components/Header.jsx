@@ -183,7 +183,7 @@ export default function Header() {
       mq.removeEventListener('change', syncHeight)
       window.removeEventListener('orientationchange', syncHeight)
     }
-  }, [pathname, scrolled, mounted, isHome])
+  }, [pathname, mounted, isHome, menuOpen])
 
   function handleSectionNav(e, sectionId) {
     e.preventDefault()
@@ -207,7 +207,7 @@ export default function Header() {
   }
 
   const headerMotionClass =
-    'transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none'
+    'transition-transform duration-300 max-md:duration-[220ms] ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none'
   const allowScrollHide = isMobileViewport
   const headerHideClass = allowScrollHide && scrollHidden && scrolled ? 'header-scroll-hidden' : ''
 

@@ -13,14 +13,7 @@ self.addEventListener('activate', (event) => {
       const keys = await caches.keys()
       await Promise.all(keys.map((key) => caches.delete(key)))
       await self.registration.unregister()
-
-      const clients = await self.clients.matchAll({ type: 'window', includeUncontrolled: true })
-      await Promise.all(
-        clients.map((client) => {
-          if (client.url && 'navigate' in client) return client.navigate(client.url)
-          return undefined
-        })
-      )
+      // No forzar client.navigate(): recargaba cada pestaña en bucle al activarse el SW.
     })()
   )
 })

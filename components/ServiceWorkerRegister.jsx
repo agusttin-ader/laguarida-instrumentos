@@ -19,11 +19,24 @@ export default function ServiceWorkerRegister() {
           regs.map(async (reg) => {
             const script =
               reg.active?.scriptURL || reg.installing?.scriptURL || reg.waiting?.scriptURL || ''
-            if (!script.includes('sw-admin.js')) {
+            if (script.includes('sw-admin.js')) return
+            try {
               await reg.unregister()
+            } catch {
+              /* ignore */
             }
           })
         )
+        if (navigator.serviceWorker.controller) {
+          const controllerUrl = navigator.serviceWorker.controller.scriptURL || ''
+          if (controllerUrl.includes('/sw.js') && !controllerUrl.includes('sw-admin')) {
+            try {
+              await navigator.serviceWorker.getRegistration()?.unregister()
+            } catch {
+              /* ignore */
+            }
+          }
+        }
       } catch {
         /* ignore */
       }

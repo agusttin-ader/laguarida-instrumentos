@@ -7,7 +7,8 @@ import CatalogSidebarDivider from './CatalogSidebarDivider'
 import CatalogSidebarBrandLink from './CatalogSidebarBrandLink'
 import CatalogSidebarModelItem from './CatalogSidebarModelItem'
 import CatalogEditorialCard from './CatalogEditorialCard'
-import FilterSelect from './FilterSelect'
+import CatalogMobileBrandChips from './CatalogMobileBrandChips'
+import CatalogMobileModelChips from './CatalogMobileModelChips'
 import ProductCard from './ProductCard'
 import ProductGridMotion from './motion/ProductGridMotion'
 import {
@@ -66,8 +67,8 @@ function BrandPairHeading({ homeBrand, brandName }) {
 
 function BrandIntro({ brand, brandLogo, isOtrosBrand }) {
   return (
-    <header className="catalog-page-header__intro">
-      <nav aria-label="Breadcrumb" className="mb-1.5 text-xs text-[var(--dark-muted)] sm:text-sm">
+    <header className="catalog-page-header__intro m-page-head max-md:border-none">
+      <nav aria-label="Breadcrumb" className="mb-1.5 hidden text-xs text-[var(--dark-muted)] sm:block sm:text-sm">
         <ol className="flex flex-wrap items-center gap-1.5">
           <li>
             <Link
@@ -93,31 +94,36 @@ function BrandIntro({ brand, brandLogo, isOtrosBrand }) {
         </ol>
       </nav>
 
-      <Link
-        href={catalogHref()}
-        className="no-custom-btn mb-2 inline-flex min-h-[40px] items-center gap-1.5 py-0.5 text-sm font-medium text-[var(--dark-muted)] transition-colors hover:text-[var(--dark-text-primary)]"
-      >
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
-          <path d="M19 12H5M12 19l-7-7 7-7" />
-        </svg>
-        Volver al catálogo
-      </Link>
+      <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
+        <Link
+          href={catalogHref()}
+          className="no-custom-btn inline-flex min-h-[40px] shrink-0 items-center gap-1.5 py-0.5 text-sm font-medium text-[var(--dark-muted)] transition-colors hover:text-[var(--dark-text-primary)]"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+            <path d="M19 12H5M12 19l-7-7 7-7" />
+          </svg>
+          <span className="max-sm:sr-only">Volver al catálogo</span>
+          <span className="sm:hidden" aria-hidden>
+            Catálogo
+          </span>
+        </Link>
+        {brandLogo ? (
+          <img
+            src={brandLogo}
+            alt={brand.name}
+            className="catalog-brand-header__logo catalog-brand-header__logo--compact max-sm:mt-0 sm:mt-0"
+          />
+        ) : (
+          <h1 className="section-heading-editorial text-[1.35rem] sm:text-[clamp(1.5rem,4vw,2rem)]">
+            {brand.name}
+          </h1>
+        )}
+      </div>
 
-      <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[var(--dark-muted)]">
+      <p className="mt-2 hidden text-xs font-semibold uppercase tracking-[0.24em] text-[var(--dark-muted)] sm:block">
         {brand.kicker}
       </p>
-      {brandLogo ? (
-        <img
-          src={brandLogo}
-          alt={brand.name}
-          className="catalog-brand-header__logo mt-2.5"
-        />
-      ) : (
-        <h1 className="section-heading-editorial mt-2.5">
-          {brand.name}
-        </h1>
-      )}
-      <p className="mt-2.5 max-w-2xl text-sm leading-relaxed text-[var(--dark-muted)] sm:mt-3 sm:text-base">
+      <p className="mt-2.5 hidden max-w-2xl text-sm leading-relaxed text-[var(--dark-muted)] sm:mt-3 sm:block sm:text-base">
         {isOtrosBrand
           ? 'Instrumentos fuera de las marcas principales. Elegí el tipo en la columna izquierda.'
           : 'Podés ver todo el stock de la marca o filtrar por modelo.'}
@@ -186,20 +192,6 @@ export default function CatalogBrandView({
     )
   }
 
-  const modelSelectOptions = useMemo(
-    () => [
-      {
-        value: '',
-        label: `Todos · ${brandProducts.length} en stock`,
-      },
-      ...modelGroups.map((group) => ({
-        value: group.id,
-        label: `${group.label} · ${group.count} en stock`,
-      })),
-    ],
-    [modelGroups, brandProducts.length]
-  )
-
   const sidebar = (
     <aside className="catalog-layout-grid__brands catalog-sidebar-sticky hidden md:block">
       <nav aria-label="Marcas" className="catalog-sidebar-nav">
@@ -248,7 +240,16 @@ export default function CatalogBrandView({
 
   const mainContent = (
     <div className="catalog-layout-grid__main min-w-0" id="catalog-results">
-      <div className="mb-4 border-b border-[var(--dark-border)] pb-4 max-md:mb-3 max-md:pb-3 md:mb-6 md:pb-5">
+      <div className="catalog-mobile-categories md:hidden">
+        <CatalogMobileModelChips
+          modelGroups={modelGroups}
+          brandProductCount={brandProducts.length}
+          activeModelId={activeModelId || ''}
+          onSelect={selectModel}
+        />
+      </div>
+
+      <div className="catalog-brand-main-head mb-4 border-b border-[var(--dark-border)] pb-4 max-md:hidden md:mb-6 md:pb-5">
         {activeGroup ? (
           activeModelLogo ? (
             <img
@@ -279,6 +280,15 @@ export default function CatalogBrandView({
             : `${viewCount} ${viewCount === 1 ? 'unidad' : 'unidades'} en stock`}
         </p>
       </div>
+
+      <p className="catalog-brand-stock-hint md:hidden mb-2.5 text-xs text-[var(--dark-muted)]" aria-live="polite">
+        {viewCount === 0
+          ? 'Sin stock por ahora'
+          : `${viewCount} ${viewCount === 1 ? 'instrumento' : 'instrumentos'}`}
+        {activeGroup?.label ? (
+          <span className="text-[var(--dark-muted)]/80"> · {activeGroup.label}</span>
+        ) : null}
+      </p>
 
       {viewCount === 0 ? (
         <div className="rounded-2xl border border-[var(--dark-border)] bg-[var(--dark-bg-card)] px-6 py-10 text-center sm:px-8">
@@ -317,7 +327,7 @@ export default function CatalogBrandView({
   return (
     <div className="catalog-brand-view">
       {/* Móvil: marca (banner solo desktop/tablet) */}
-      <div className="md:hidden mb-3">
+      <div className="catalog-page-header-mobile md:hidden mb-2">
         <BrandIntro
           brand={brand}
           brandLogo={brandLogo}
@@ -356,21 +366,7 @@ export default function CatalogBrandView({
         </div>
       ) : (
         <>
-          <div className="catalog-model-select md:hidden mb-4 max-md:mb-3">
-            <FilterSelect
-              label="Modelo"
-              value={activeModelId || ''}
-              options={modelSelectOptions}
-              onChange={(modelId) => selectModel(modelId)}
-            />
-          </div>
-
-          {/*
-            Mismo layout que catálogo general:
-            intro (marca) | banner
-            sidebar       | productos
-          */}
-          <div className="catalog-layout-grid catalog-layout-grid--with-header grid gap-6 md:grid-cols-[minmax(220px,280px)_1fr] md:gap-8 lg:gap-10">
+          <div className="catalog-layout-grid catalog-layout-grid--with-header grid gap-6 md:grid-cols-[minmax(220px,280px)_1fr] md:gap-8 lg:gap-10 max-md:gap-3">
             <div className="catalog-layout-grid__intro hidden md:block">
               <BrandIntro
                 brand={brand}
