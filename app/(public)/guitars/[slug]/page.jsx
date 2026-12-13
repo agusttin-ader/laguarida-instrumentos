@@ -6,7 +6,6 @@ import { getPublicCatalogRows } from '../../../../lib/data/publicCatalog'
 import imageService from '../../../../lib/utils/imageService'
 import ProductShareAndFavorite from '../../../../components/ProductShareAndFavorite'
 import ProductPageCTA from '../../../../components/ProductPageCTA'
-import ProductMobileStickyBar from '../../../../components/ProductMobileStickyBar'
 import ProductDesktopPurchasePanel from '../../../../components/ProductDesktopPurchasePanel'
 import ProductPurchaseTrustSignals from '../../../../components/ProductPurchaseTrustSignals'
 import ProductDetailInfoPanel from '../../../../components/ProductDetailInfoPanel'
@@ -561,11 +560,6 @@ export default async function GuitarPage({ params }) {
         </FadeInView>
       )}
 
-      <ProductMobileStickyBar
-        productName={product.name}
-        priceLabel={priceLabel}
-        consultHref={consultHref}
-      />
     </div>
   )
 }
