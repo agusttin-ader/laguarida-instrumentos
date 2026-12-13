@@ -10,6 +10,7 @@ import { useFavorites } from './ProductShareAndFavorite'
 import { useToast } from './ToastContext'
 import { usePremiumImageFade } from '../hooks/usePremiumImageFade'
 import { resolveProductBrandLogo, resolveProductImageFallbackLogo } from '../lib/catalog/resolveProductBrandLogo'
+import { getProductViewCtaLabel } from '../lib/catalog/productViewCtaLabel'
 import {
   CARD_IMAGE_SIZES,
   CARD_IMAGE_SIZES_CAROUSEL,
@@ -428,8 +429,8 @@ const ProductCardGallery = React.memo(function ProductCardGallery({
         >
           {p.price ? formatPriceDisplay(p.price) : '—'}
         </p>
-        <span className="order-4 mt-auto hidden items-center gap-1.5 pt-3 text-xs font-medium text-[var(--dark-text-secondary)] max-[767px]:hidden md:inline-flex">
-          Ver producto
+        <span className="order-4 mt-auto inline-flex items-center gap-1.5 pt-2 text-[11px] font-medium text-[var(--dark-text-secondary)] max-md:pt-1.5 md:pt-3 md:text-xs">
+          {getProductViewCtaLabel(p)}
           <svg className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden>
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
           </svg>

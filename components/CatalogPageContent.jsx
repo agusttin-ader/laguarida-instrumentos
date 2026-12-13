@@ -121,7 +121,6 @@ export default function CatalogPageContent({
       <FadeInView
         as="div"
         variant="fade-up"
-        delay={0.04}
         className="catalog-layout-grid catalog-layout-grid--with-header grid gap-6 md:grid-cols-[minmax(220px,280px)_1fr] md:gap-8 lg:gap-10"
       >
         <div className="catalog-layout-grid__intro hidden md:block">

@@ -1,14 +1,15 @@
 /* ===================== Motion: corto y barato en compositor ===================== */
 :root {
-  --motion-fast: 90ms;
-  --motion-base: 140ms;
-  --motion-slow: 180ms;
-  --motion-ease: cubic-bezier(0.22, 1, 0.36, 1);
-  --motion-ease-fluid: cubic-bezier(0.32, 0.72, 0, 1);
-  --motion-ease-premium: cubic-bezier(0.16, 1, 0.3, 1);
-  --motion-duration-reveal: 340ms;
-  --motion-duration-grid: 240ms;
-  --motion-stagger-step: 30ms;
+  --motion-fast: 220ms;
+  --motion-base: 420ms;
+  --motion-slow: 720ms;
+  /* Misma curva que el rise editorial (ease-out largo, sin rebote) */
+  --motion-ease: cubic-bezier(0.12, 0.85, 0.2, 1);
+  --motion-ease-fluid: cubic-bezier(0.12, 0.85, 0.2, 1);
+  --motion-ease-premium: cubic-bezier(0.12, 0.85, 0.2, 1);
+  --motion-duration-reveal: 900ms;
+  --motion-duration-grid: 780ms;
+  --motion-stagger-step: 90ms;
 }
 
 @keyframes filter-grid-crossfade {
@@ -39,12 +40,10 @@ main > section {
 
 @keyframes page-route-fade-in {
   from {
-    opacity: 0.92;
-    transform: translate3d(0, 4px, 0);
+    opacity: 0.88;
   }
   to {
     opacity: 1;
-    transform: translate3d(0, 0, 0);
   }
 }
 
@@ -60,12 +59,15 @@ main > section {
 
 @media (max-width: 767px) {
   :root {
-    --motion-fast: 80ms;
-    --motion-base: 120ms;
-    --motion-slow: 160ms;
-    --motion-duration-reveal: 320ms;
-    --motion-duration-grid: 220ms;
-    --motion-stagger-step: 28ms;
+    --motion-duration-reveal: 780ms;
+    --motion-duration-grid: 680ms;
+    --motion-stagger-step: 72ms;
+  }
+
+  /* En touch no elevar cards (evita “saltitos” al tap) */
+  .card-interactive:hover,
+  .card-interactive:active {
+    transform: none;
   }
 
   .filter-grid-updating {
@@ -87,12 +89,13 @@ main > section {
     border-color var(--motion-base) var(--motion-ease);
 }
 .card-interactive:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.16);
-  border-color: rgba(255, 255, 255, 0.12);
+  transform: translate3d(0, -3px, 0);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.22);
+  border-color: rgba(255, 255, 255, 0.14);
 }
 .card-interactive:active {
-  transform: translateY(-1px) scale(0.998);
+  transform: translate3d(0, -1px, 0);
+  transition-duration: 120ms;
 }
 /* Catálogo editorial: casi sin sombra; el hover global añade una muy suave */
 .card-editorial.card-interactive {
@@ -147,7 +150,7 @@ button:not(.no-custom-btn):active {
 @keyframes home-hero-line-in {
   from {
     opacity: 0;
-    transform: translate3d(0, 14px, 0);
+    transform: translate3d(0, 18px, 0);
   }
   to {
     opacity: 1;
@@ -155,33 +158,49 @@ button:not(.no-custom-btn):active {
   }
 }
 
+@keyframes home-hero-rule {
+  from {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+  to {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .home-hero__content--motion > .hero-kicker {
-    animation: home-hero-line-in 0.78s var(--motion-ease-premium) 0.12s both;
+    animation: home-hero-line-in 1.15s var(--motion-ease-premium) 0.12s both;
+  }
+
+  .home-hero__content--motion > .hero-kicker::after {
+    transform-origin: left center;
+    animation: home-hero-rule 1.15s var(--motion-ease-premium) 0.28s both;
   }
 
   .home-hero__content--motion > h1 {
-    animation: home-hero-line-in 0.82s var(--motion-ease-premium) 0.2s both;
+    animation: home-hero-line-in 1.2s var(--motion-ease-premium) 0.22s both;
   }
 
   .home-hero__content--motion > .hero-lead {
-    animation: home-hero-line-in 0.76s var(--motion-ease-premium) 0.3s both;
+    animation: home-hero-line-in 1.15s var(--motion-ease-premium) 0.54s both;
   }
 
   .home-hero__content--motion > .mt-8,
   .home-hero__content--motion > .mt-9 {
-    animation: home-hero-line-in 0.72s var(--motion-ease-premium) 0.4s both;
+    animation: home-hero-line-in 1.15s var(--motion-ease-premium) 0.72s both;
   }
 
   .page-home .home-hero__photo-sharp {
-    animation: home-hero-photo-in 1.05s var(--motion-ease-fluid) both;
+    animation: home-hero-photo-in 1.6s cubic-bezier(0.12, 0.72, 0.18, 1) 0.08s both;
   }
 }
 
 @keyframes home-hero-photo-in {
   from {
-    opacity: 0.88;
-    transform: scale3d(1.03, 1.03, 1);
+    opacity: 0;
+    transform: scale3d(1.04, 1.04, 1);
   }
   to {
     opacity: 1;

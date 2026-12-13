@@ -35,21 +35,6 @@
     padding-bottom: max(0.5rem, env(safe-area-inset-bottom, 0px)) !important;
   }
 
-  /* Sin animaciones de entrada en rutas de conversión (menos saltos de layout) */
-  body.page-product .motion-reveal,
-  body.page-catalog .motion-reveal,
-  body.page-favoritos .motion-reveal {
-    animation: none !important;
-    opacity: 1 !important;
-    transform: none !important;
-  }
-
-  body.page-product .product-cta-entrance {
-    animation: none !important;
-    opacity: 1 !important;
-    transform: none !important;
-  }
-
   /* ── Home ── */
   body.page-home #seleccion-destacada {
     padding-top: var(--mobile-space-lg) !important;

@@ -16,7 +16,6 @@ const LOGO_SRC = SITE_LOGO_SRC
 const SCROLL_THRESHOLD = 72
 const SCROLL_DELTA = 10
 const DESKTOP_HEADER_QUERY = '(min-width: 768px)'
-const MOBILE_HEADER_QUERY = '(max-width: 767px)'
 const WA_HREF = buildWaMeHref(WHATSAPP_DEFAULT_WEB_MESSAGE)
 
 const NAV_ITEMS = [
@@ -58,7 +57,6 @@ export default function Header() {
   const [scrollHidden, setScrollHidden] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
   const [isDesktopHeader, setIsDesktopHeader] = useState(getInitialDesktopHeader)
-  const [isMobileViewport, setIsMobileViewport] = useState(false)
   const [mounted, setMounted] = useState(false)
   const lastScrollYRef = useRef(0)
   const desktopHeaderRef = useRef(null)
@@ -80,15 +78,6 @@ export default function Header() {
 
   useEffect(() => {
     if (typeof window === 'undefined') return
-    const mq = window.matchMedia(MOBILE_HEADER_QUERY)
-    const sync = () => setIsMobileViewport(mq.matches)
-    sync()
-    mq.addEventListener('change', sync)
-    return () => mq.removeEventListener('change', sync)
-  }, [])
-
-  useEffect(() => {
-    if (typeof window === 'undefined') return
     let ticking = false
     lastScrollYRef.current = window.scrollY
 
@@ -101,12 +90,9 @@ export default function Header() {
         const prevY = lastScrollYRef.current
         const delta = y - prevY
         const nextScrolled = y > SCROLL_THRESHOLD
-        const isMobile = window.matchMedia(MOBILE_HEADER_QUERY).matches
-        const allowScrollHide = isMobile
-
         setScrolled((prev) => (prev === nextScrolled ? prev : nextScrolled))
 
-        if (!allowScrollHide || !nextScrolled || menuOpen) {
+        if (!nextScrolled || menuOpen) {
           setScrollHidden(false)
         } else if (delta > SCROLL_DELTA) {
           setScrollHidden(true)
@@ -130,18 +116,10 @@ export default function Header() {
   useEffect(() => {
     if (typeof document === 'undefined' || typeof window === 'undefined') return undefined
 
-    const syncBodyClass = () => {
-      const isMobile = window.matchMedia(MOBILE_HEADER_QUERY).matches
-      const hidden = isMobile && scrollHidden && scrolled
-      document.body.classList.toggle('mobile-header-scroll-hidden', hidden)
-    }
-
-    syncBodyClass()
-    const mq = window.matchMedia(MOBILE_HEADER_QUERY)
-    mq.addEventListener('change', syncBodyClass)
+    const hidden = scrollHidden && scrolled
+    document.body.classList.toggle('mobile-header-scroll-hidden', hidden)
 
     return () => {
-      mq.removeEventListener('change', syncBodyClass)
       document.body.classList.remove('mobile-header-scroll-hidden')
     }
   }, [scrollHidden, scrolled])
@@ -208,8 +186,7 @@ export default function Header() {
 
   const headerMotionClass =
     'transition-transform duration-300 max-md:duration-[220ms] ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none'
-  const allowScrollHide = isMobileViewport
-  const headerHideClass = allowScrollHide && scrollHidden && scrolled ? 'header-scroll-hidden' : ''
+  const headerHideClass = scrollHidden && scrolled ? 'header-scroll-hidden' : ''
 
   const navLinkBase = 'header-nav-link focus-visible:ring-0'
 

@@ -2,7 +2,7 @@
 .product-cta-entrance {
   opacity: 0;
   transform: translateY(4px);
-  animation: premium-enter-up var(--motion-base) var(--motion-ease) both;
+  animation: motion-fade-up var(--motion-duration-reveal) var(--motion-ease-premium) both;
   animation-delay: 60ms;
 }
 @media (prefers-reduced-motion: reduce) {

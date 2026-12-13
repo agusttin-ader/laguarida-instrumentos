@@ -451,7 +451,22 @@ html, body, #__next, #root, main {
 }
 
 .home-hero .hero-kicker {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 0.55rem;
   color: var(--accent-gold-light);
+}
+
+.home-hero .hero-kicker::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 2.75rem;
+  height: 2px;
+  border-radius: 999px;
+  background: var(--accent-gold-light);
+  transform-origin: left center;
 }
 
 .home-hero .hero-lead {
@@ -936,26 +951,11 @@ body.page-home header.site-header-bar.header-home-mobile:not(.header-scrolled) {
   }
 }
 
-/* Responsive section spacing (mobile-first, proporcional) */
+/* El ritmo vertical lo definen las clases de cada bloque.
+   Un padding en `section` se sumaba al de home, PDP, FAQ y catálogo. */
 section {
-  padding-top: 1.25rem;
-  padding-bottom: 1.25rem;
-}
-@media (min-width: 640px) {
-  section { padding-top: 1.5rem; padding-bottom: 1.5rem; }
-}
-@media (min-width: 768px) {
-  section { padding-top: 2rem; padding-bottom: 2rem; }
-}
-@media (min-width: 1024px) {
-  section { padding-top: 2.5rem; padding-bottom: 2.5rem; }
-}
-
-@media (max-width: 767px) {
-  section:not(.home-hero-section):not(.product-detail-hero-section):not(.pdp-related-section):not(#about-section):not(#faq-section) {
-    padding-top: var(--mobile-space-md);
-    padding-bottom: var(--mobile-space-md);
-  }
+  padding-top: 0;
+  padding-bottom: 0;
 }
 
 /* Container: aligned with layoutShellClassName */

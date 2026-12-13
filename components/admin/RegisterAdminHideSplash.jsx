@@ -14,13 +14,7 @@ export default function RegisterAdminHideSplash() {
       removed = true
       el.classList.add('admin-boot-splash-fade')
       el.setAttribute('aria-hidden', 'true')
-      window.setTimeout(() => {
-        try {
-          el.remove()
-        } catch {
-          /* empty */
-        }
-      }, 220)
+      el.style.pointerEvents = 'none'
     }
 
     const hideSoon = () => window.__adminHideSplash?.()

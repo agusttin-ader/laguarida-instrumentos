@@ -4,8 +4,9 @@ import { MOTION_VARIANT_CLASS } from '../../lib/motion/presets'
 import { useReveal } from '../../hooks/useReveal'
 
 /**
- * Revela contenido al scroll con animación CSS ligera (sin motion/react).
- * SSR: contenido visible; el oculto previo solo aplica fuera del viewport tras hidratar.
+ * Revela contenido al scroll con animación CSS.
+ * SSR: visible. Fuera de viewport: se arma oculto y anima al entrar.
+ * Ya en viewport: se queda visible sin animar (sin flash).
  */
 export default function FadeInView({
   children,

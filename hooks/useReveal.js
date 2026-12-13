@@ -13,33 +13,36 @@ function isInViewport(el, margin = 48) {
 }
 
 /**
- * Revela un elemento al entrar en viewport. SSR-safe: sin opacity:0 en el HTML inicial.
- * Nunca vuelve a "hidden" tras revelar (evita oscilación con IntersectionObserver).
+ * Revela un elemento al entrar en viewport.
+ * SSR: idle (visible, sin animación).
+ * Tras hidratar:
+ * - ya en viewport → shown (sin flash)
+ * - fuera → hidden, luego visible con animación
  */
 export function useReveal({
-  threshold = 0.06,
-  rootMargin = '0px 0px -6% 0px',
+  threshold = 0.08,
+  rootMargin = '0px 0px -4% 0px',
   delay = 0,
   disabled = false,
 } = {}) {
   const ref = useRef(null)
-  /** idle = contenido visible sin animación; visible = animación de entrada */
+  /** idle | hidden | visible | shown */
   const [phase, setPhase] = useState('idle')
   const revealedRef = useRef(false)
 
   useLayoutEffect(() => {
     const el = ref.current
-    if (!el || disabled || revealedRef.current) {
+    if (!el || revealedRef.current) {
       if (disabled && !revealedRef.current) {
         revealedRef.current = true
-        setPhase('visible')
+        setPhase('shown')
       }
       return undefined
     }
 
-    if (prefersReducedMotion()) {
+    if (disabled || prefersReducedMotion()) {
       revealedRef.current = true
-      setPhase('visible')
+      setPhase('shown')
       return undefined
     }
 
@@ -49,14 +52,14 @@ export function useReveal({
       setPhase('visible')
     }
 
+    // Ya visible en pantalla: no animar (evita flash idle → opacity 0 → in).
     if (isInViewport(el)) {
-      if (delay > 0) {
-        const timer = window.setTimeout(reveal, delay * 1000)
-        return () => window.clearTimeout(timer)
-      }
-      reveal()
+      revealedRef.current = true
+      setPhase('shown')
       return undefined
     }
+
+    setPhase('hidden')
 
     const observer = new IntersectionObserver(
       (entries) => {

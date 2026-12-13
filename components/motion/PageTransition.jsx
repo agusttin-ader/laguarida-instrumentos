@@ -6,7 +6,7 @@ import { shouldAnimatePageEnter } from '../../lib/motion/pageTransitionPolicy'
 
 const MOBILE_QUERY = '(max-width: 767px)'
 const REDUCED_MOTION_QUERY = '(prefers-reduced-motion: reduce)'
-const ENTER_ANIMATION_MS = 200
+const ENTER_ANIMATION_MS = 720
 
 function readMotionPrefs() {
   if (typeof window === 'undefined') {

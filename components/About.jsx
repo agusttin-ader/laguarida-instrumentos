@@ -22,7 +22,7 @@ export default function About({ compactTop = false }) {
             Guitarras e instrumentos seleccionados, con trato cercano y asesoramiento real para quienes buscan un sonido propio.
           </p>
 
-          <div className="grid gap-6 md:grid-cols-[minmax(0,1.65fr)_minmax(0,1fr)] md:gap-10 lg:gap-14 md:items-start">
+          <div className="grid gap-5 md:grid-cols-[minmax(0,1.65fr)_minmax(0,1fr)] md:gap-8 lg:gap-12 md:items-start">
             <div className="min-w-0">
               <div className="prose prose-sm max-w-none text-base text-[var(--dark-text-secondary)] md:hidden [&>p]:mb-0 [&>p]:leading-relaxed [&>p]:text-base">
                 <p>

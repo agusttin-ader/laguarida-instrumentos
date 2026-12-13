@@ -90,13 +90,13 @@ export default function Footer({ compact = false }) {
       ? 'mt-0 md:mt-10'
       : isProductPage
         ? 'mt-2 max-md:mt-2 md:mt-12'
-        : 'mt-10 md:mt-14'
+        : 'mt-8 md:mt-12'
 
   const shellPad = compact
     ? 'py-4 md:py-3'
     : isProductPage
       ? 'py-8 sm:py-10 max-md:pt-6 max-md:pb-[max(1rem,env(safe-area-inset-bottom,0px))]'
-      : 'py-8 max-md:pt-6 max-md:pb-[max(2rem,calc(4.5rem+env(safe-area-inset-bottom,0px)))] sm:py-12'
+      : 'py-8 max-md:pt-5 max-md:pb-[max(1.5rem,calc(3.75rem+env(safe-area-inset-bottom,0px)))] sm:py-10'
 
   const handleHome = useCallback(
     (e) => {

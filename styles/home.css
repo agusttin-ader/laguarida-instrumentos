@@ -576,6 +576,13 @@
   border-radius: 9999px;
   background: var(--vivid-gradient);
   box-shadow: 0 0 14px rgba(var(--palette-flame-rgb), 0.45), 0 0 22px rgba(var(--palette-orange-rgb), 0.28);
+  transform-origin: left center;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .motion-reveal--in .section-underline-ocre::after {
+    animation: home-hero-rule 1.15s cubic-bezier(0.12, 0.85, 0.2, 1) 0.2s both;
+  }
 }
 
 /* Header auto-hide al scroll */
@@ -1303,16 +1310,3 @@ header.site-header-bar.header-scroll-hidden {
   transform: translateX(3px);
 }
 
-/* Etapa 6: scroll más liviano bajo el hero (mobile) */
-@media (max-width: 767px) {
-  body.page-home .home-below-hero-band,
-  body.page-home #about-section,
-  body.page-home #faq-section {
-    content-visibility: auto;
-    contain-intrinsic-size: auto 280px;
-  }
-
-  body.page-home #seleccion-destacada .motion-reveal--armed {
-    --motion-duration-reveal: 280ms;
-  }
-}

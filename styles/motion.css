@@ -7,7 +7,7 @@
 @keyframes motion-fade-up {
   from {
     opacity: 0;
-    transform: translate3d(0, 6px, 0);
+    transform: translate3d(0, 14px, 0);
   }
   to {
     opacity: 1;
@@ -56,11 +56,11 @@
 @keyframes product-enter-soft-in {
   from {
     opacity: 0;
-    transform: translate3d(0, 6px, 0) scale3d(0.992, 0.992, 1);
+    transform: translate3d(0, 14px, 0);
   }
   to {
     opacity: 1;
-    transform: translate3d(0, 0, 0) scale3d(1, 1, 1);
+    transform: translate3d(0, 0, 0);
   }
 }
 
@@ -69,9 +69,11 @@
   will-change: auto;
 }
 
+/* Solo ocultar fuera de viewport; nunca partir de opacity 0 si ya se pintó */
 .motion-reveal--armed.motion-reveal--hidden {
   opacity: 0;
-  transform: translate3d(0, 6px, 0);
+  transform: translate3d(0, 14px, 0);
+  pointer-events: none;
 }
 
 .motion-reveal--armed.motion-variant-fade-in.motion-reveal--hidden {
@@ -110,21 +112,6 @@
   animation: motion-fade-right var(--motion-duration-reveal, 520ms) var(--motion-ease-fluid) both;
 }
 
-/* Scroll-driven reveal (sin JS cuando el navegador lo soporta) */
-@supports (animation-timeline: view()) {
-  .motion-reveal-view.motion-variant-fade-up {
-    animation: motion-fade-up linear both;
-    animation-timeline: view();
-    animation-range: entry 0% cover 22%;
-  }
-
-  .motion-reveal-view.motion-variant-fade-in {
-    animation: motion-fade-in linear both;
-    animation-timeline: view();
-    animation-range: entry 0% cover 18%;
-  }
-}
-
 /* ── Stagger group ─────────────────────────────────────────────────────── */
 .motion-stagger > .motion-stagger-item {
   animation: motion-fade-up var(--motion-duration-reveal, 520ms) var(--motion-ease-premium, cubic-bezier(0.16, 1, 0.3, 1)) both;
@@ -132,16 +119,22 @@
 }
 
 /* ── Product grids ─────────────────────────────────────────────────────── */
+.product-grid--enter.product-grid--pending .home-grid-product-cell,
+.product-grid--enter.product-grid--pending .product-enter-cell {
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+}
+
 .product-grid--enter.product-grid--armed .home-grid-product-cell,
 .product-grid--enter.product-grid--armed .product-enter-cell {
-  animation: product-enter-soft-in var(--motion-duration-grid, 340ms) var(--motion-ease-premium, cubic-bezier(0.16, 1, 0.3, 1)) both;
-  animation-delay: calc(min(var(--enter-i, 0), 5) * var(--motion-stagger-step, 36ms));
+  animation: product-enter-soft-in var(--motion-duration-grid, 780ms) var(--motion-ease-premium, cubic-bezier(0.12, 0.85, 0.2, 1)) both;
+  animation-delay: calc(min(var(--enter-i, 0), 5) * var(--motion-stagger-step, 90ms));
 }
 
 .product-grid--slow-enter.product-grid--armed .home-grid-product-cell,
 .product-grid--slow-enter.product-grid--armed .product-enter-cell {
-  animation-duration: 300ms;
-  animation-delay: calc(min(var(--enter-i, 0), 5) * 36ms);
+  animation-duration: 0.92s;
+  animation-delay: calc(min(var(--enter-i, 0), 4) * 0.1s);
 }
 
 /* ── Hover lift (opcional, compositor-friendly) ────────────────────────── */
@@ -157,10 +150,8 @@
 
 /* ── Image reveal (sin depender de /_next/image) ───────────────────────── */
 .image-premium-enter {
-  transform: scale3d(1.018, 1.018, 1);
-  transition:
-    opacity 0.48s var(--motion-ease-premium, cubic-bezier(0.16, 1, 0.3, 1)),
-    transform 0.58s var(--motion-ease-premium, cubic-bezier(0.16, 1, 0.3, 1));
+  transform: none;
+  transition: opacity 0.42s var(--motion-ease-premium, cubic-bezier(0.22, 1, 0.36, 1));
 }
 
 .image-premium-enter.image-premium-enter--done {
@@ -180,7 +171,9 @@
   .motion-stagger > .motion-stagger-item,
   .product-grid--enter .home-grid-product-cell,
   .product-grid--enter .product-enter-cell,
-  .product-grid--slow-enter .home-grid-product-cell {
+  .product-grid--slow-enter .home-grid-product-cell,
+  .product-grid--enter.product-grid--pending .home-grid-product-cell,
+  .product-grid--enter.product-grid--pending .product-enter-cell {
     animation: none !important;
     opacity: 1 !important;
     transform: none !important;

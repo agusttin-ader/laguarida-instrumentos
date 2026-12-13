@@ -1,23 +1,6 @@
 /* Mobile-first: fluidez táctil, scroll y catálogo (≤767px) */
 
 @media (max-width: 767px) {
-  /* Entrada más liviana en rutas de conversión (sin translate en toda la página) */
-  @keyframes page-route-fade-mobile {
-    from {
-      opacity: 0.94;
-    }
-    to {
-      opacity: 1;
-    }
-  }
-
-  body.page-catalog .page-route-enter,
-  body.page-favoritos .page-route-enter,
-  body.page-legal .page-route-enter {
-    animation: page-route-fade-mobile var(--motion-fast) var(--motion-ease-fluid) both;
-    transform: none;
-  }
-
   /* Menos trabajo en hover (solo touch) */
   .card-interactive:hover,
   .card-interactive:active {

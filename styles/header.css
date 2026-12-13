@@ -2,11 +2,18 @@
 header.site-header-bar,
 .site-header-mobile-shell {
   transition:
+    transform 280ms cubic-bezier(0.22, 1, 0.36, 1),
     background-color 280ms cubic-bezier(0.32, 0.72, 0, 1),
     backdrop-filter 280ms cubic-bezier(0.32, 0.72, 0, 1),
     -webkit-backdrop-filter 280ms cubic-bezier(0.32, 0.72, 0, 1),
     box-shadow 280ms cubic-bezier(0.32, 0.72, 0, 1),
     border-color 280ms cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+header.site-header-bar.header-scroll-hidden,
+.site-header-mobile-shell.header-scroll-hidden {
+  transform: translate3d(0, -110%, 0) !important;
+  pointer-events: none;
 }
 
 @media (max-width: 767px) {
@@ -326,8 +333,8 @@ header.header-scrolled .header-logo-wrapper .logo-dark {
   }
 
   .product-cta-entrance {
-    animation-duration: 200ms;
-    animation-delay: 0ms;
+    animation-duration: var(--motion-duration-reveal);
+    animation-delay: 40ms;
   }
 
   /* Grid catálogo / cards: gap unificado */

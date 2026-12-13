@@ -461,7 +461,7 @@
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  animation: filter-select-value-in 340ms var(--motion-ease-fluid) both;
+  animation: none;
 }
 
 @keyframes filter-select-value-in {
