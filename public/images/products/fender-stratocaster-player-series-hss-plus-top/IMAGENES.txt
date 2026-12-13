@@ -1,0 +1,21 @@
+Producto: Fender Stratocaster Player Series HSS Plus Top.
+Carpeta: public/images/products/fender-stratocaster-player-series-hss-plus-top/
+
+Nombres que usa el sitio en local (generado por npm run sync:catalog):
+
+1. 1797172832726-e824cfc4d964-WhatsApp-Image-2026-12-10-at-13.59.45--1-.jpg
+2. 1797172850225-1db14a77ba68-WhatsApp-Image-2026-12-10-at-13.59.45.jpg
+3. 1797172856278-4a0019c78431-WhatsApp-Image-2026-12-10-at-13.59.45--4-.jpg
+4. 1797172863441-74abf9f51dc3-WhatsApp-Image-2026-12-10-at-13.59.45--2-.jpg
+5. 1797172865852-35c6c9081d16-WhatsApp-Image-2026-12-10-at-13.59.45--3-.jpg
+6. 1797172873058-a26360704b11-WhatsApp-Image-2026-12-10-at-13.59.46--1-.jpg
+7. 1797172875408-8c1fbd25d8a1-WhatsApp-Image-2026-12-10-at-13.59.46--2-.jpg
+8. 1797172877870-650f7bc24d27-WhatsApp-Image-2026-12-10-at-13.59.46--3-.jpg
+9. 1797172879790-cecab01cb4ad-WhatsApp-Image-2026-12-10-at-13.59.46--4-.jpg
+10. 1797172882189-012dc2cd5a25-WhatsApp-Image-2026-12-10-at-13.59.46.jpg
+11. 1797172883945-94f575ed9e90-WhatsApp-Image-2026-12-10-at-13.59.47--1-.jpg
+12. 1797172886159-e8b70f716f97-WhatsApp-Image-2026-12-10-at-13.59.47.jpg
+
+Podés soltar fotos con cualquier nombre; al volver a correr sync:catalog se renombran solas.
+
+Después de agregar fotos, generá variantes livianas: npm run images:variants

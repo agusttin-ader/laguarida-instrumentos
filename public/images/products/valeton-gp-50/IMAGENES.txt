@@ -1,0 +1,15 @@
+Producto: Valeton GP-50.
+Carpeta: public/images/products/valeton-gp-50/
+
+Nombres que usa el sitio en local (generado por npm run sync:catalog):
+
+1. 1797181213275-b93b5c4e2c6f-WhatsApp-Image-2026-12-10-at-14.03.11.jpg
+2. 1797181228382-81eb4109fab8-WhatsApp-Image-2026-12-10-at-14.03.12--1-.jpg
+3. 1797181231201-d3468ee91899-WhatsApp-Image-2026-12-10-at-14.03.12--2-.jpg
+4. 1797181233483-a601d957f014-WhatsApp-Image-2026-12-10-at-14.03.12--3-.jpg
+5. 1797181235758-787a03ee6959-WhatsApp-Image-2026-12-10-at-14.03.12.jpg
+6. 1797181238378-6cc256517d9f-WhatsApp-Image-2026-12-10-at-14.03.13.jpg
+
+Podés soltar fotos con cualquier nombre; al volver a correr sync:catalog se renombran solas.
+
+Después de agregar fotos, generá variantes livianas: npm run images:variants

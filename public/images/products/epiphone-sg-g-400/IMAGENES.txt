@@ -1,0 +1,18 @@
+Producto: Epiphone SG G-400
+Carpeta: public/images/products/epiphone-sg-g-400/
+
+Nombres que usa el sitio en local (generado por npm run sync:catalog):
+
+1. 1797173988413-d1194ec0d1c6-WhatsApp-Image-2026-12-10-at-13.59.56--1-.jpg
+2. 1797174021773-5fcbaa52713b-WhatsApp-Image-2026-12-10-at-13.59.56--2-.jpg
+3. 1797174161971-6ee023948e90-WhatsApp-Image-2026-12-10-at-13.59.56--3-.jpg
+4. 1797174163848-6fc0c155f52e-WhatsApp-Image-2026-12-10-at-13.59.56.jpg
+5. 1797174165883-3230a65fc6cc-WhatsApp-Image-2026-12-10-at-13.59.57--1-.jpg
+6. 1797174167683-bd19754d4b90-WhatsApp-Image-2026-12-10-at-13.59.57--2-.jpg
+7. 1797174169881-3e9b07b4477a-WhatsApp-Image-2026-12-10-at-13.59.57.jpg
+8. 1797174172092-e78b49e9fe54-WhatsApp-Image-2026-12-10-at-13.59.58--1-.jpg
+9. 1797174174203-dc1f5812ebf2-WhatsApp-Image-2026-12-10-at-13.59.58.jpg
+
+Podés soltar fotos con cualquier nombre; al volver a correr sync:catalog se renombran solas.
+
+Después de agregar fotos, generá variantes livianas: npm run images:variants

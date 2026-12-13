@@ -1,0 +1,22 @@
+Producto: Strat LDM
+Carpeta: public/images/products/strat-ldm/
+
+Nombres que usa el sitio en local (generado por npm run sync:catalog):
+
+1. 1797179062678-a59324307add-WhatsApp-Image-2026-12-10-at-14.02.04.jpg
+2. 1797179081641-dcb926d0f7dc-WhatsApp-Image-2026-12-10-at-14.01.47.jpg
+3. 1797179089650-09af42b5e23d-WhatsApp-Image-2026-12-10-at-14.02.03.jpg
+4. 1797179106206-107927f93ad0-WhatsApp-Image-2026-12-10-at-14.01.37.jpg
+5. 1797179108465-9fc5c9b87527-WhatsApp-Image-2026-12-10-at-14.01.46--1-.jpg
+6. 1797179110268-3ab867cc0c51-WhatsApp-Image-2026-12-10-at-14.01.46--2-.jpg
+7. 1797179112167-7b5e8c5c1f7a-WhatsApp-Image-2026-12-10-at-14.01.46--3-.jpg
+8. 1797179114170-feb93fd07860-WhatsApp-Image-2026-12-10-at-14.01.46.jpg
+9. 1797179115927-0c43bcccac28-WhatsApp-Image-2026-12-10-at-14.01.47--1-.jpg
+10. 1797179117803-f90fffc710c5-WhatsApp-Image-2026-12-10-at-14.01.47--2-.jpg
+11. 1797179119472-458711d56ce4-WhatsApp-Image-2026-12-10-at-14.01.47--3-.jpg
+12. 1797179120997-f358e219e85f-WhatsApp-Image-2026-12-10-at-14.01.47--4-.jpg
+13. 1797179125093-5c049c34136d-WhatsApp-Image-2026-12-10-at-14.01.48--1-.jpg
+
+Podés soltar fotos con cualquier nombre; al volver a correr sync:catalog se renombran solas.
+
+Después de agregar fotos, generá variantes livianas: npm run images:variants

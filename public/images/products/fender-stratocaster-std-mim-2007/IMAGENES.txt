@@ -1,0 +1,22 @@
+Producto: Fender Stratocaster Std MIM 2007.
+Carpeta: public/images/products/fender-stratocaster-std-mim-2007/
+
+Nombres que usa el sitio en local (generado por npm run sync:catalog):
+
+1. 1797172372264-83e00ca751a1-WhatsApp-Image-2026-12-10-at-13.59.24--3-.jpg
+2. 1797172381030-c33288533d40-WhatsApp-Image-2026-12-10-at-13.59.24.jpg
+3. 1797172385635-28bbce1c2b80-WhatsApp-Image-2026-12-10-at-13.59.25--4-.jpg
+4. 1797172394081-5df209702bae-WhatsApp-Image-2026-12-10-at-13.59.24--1-.jpg
+5. 1797172397372-fef64ad2f9b8-WhatsApp-Image-2026-12-10-at-13.59.24--2-.jpg
+6. 1797172401091-c560fcee1c2b-WhatsApp-Image-2026-12-10-at-13.59.24--4-.jpg
+7. 1797172411367-35ff4bccf584-WhatsApp-Image-2026-12-10-at-13.59.25--1-.jpg
+8. 1797172414063-d93d861f3ead-WhatsApp-Image-2026-12-10-at-13.59.25--2-.jpg
+9. 1797172417589-763423011054-WhatsApp-Image-2026-12-10-at-13.59.25--5-.jpg
+10. 1797172417917-136d065b1842-WhatsApp-Image-2026-12-10-at-13.59.25--3-.jpg
+11. 1797172420220-294896faccf6-WhatsApp-Image-2026-12-10-at-13.59.25.jpg
+12. 1797172422797-8f90896852be-WhatsApp-Image-2026-12-10-at-13.59.26--1-.jpg
+13. 1797172425521-92bc68ff2843-WhatsApp-Image-2026-12-10-at-13.59.26.jpg
+
+Podés soltar fotos con cualquier nombre; al volver a correr sync:catalog se renombran solas.
+
+Después de agregar fotos, generá variantes livianas: npm run images:variants

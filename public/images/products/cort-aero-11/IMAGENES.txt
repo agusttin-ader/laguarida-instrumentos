@@ -1,0 +1,19 @@
+Producto: Cort Aero 11.
+Carpeta: public/images/products/cort-aero-11/
+
+Nombres que usa el sitio en local (generado por npm run sync:catalog):
+
+1. 1797176884495-dcca48ac2668-WhatsApp-Image-2026-12-10-at-14.00.29--2-.jpg
+2. 1797177405560-38fa3b97be04-WhatsApp-Image-2026-12-10-at-14.00.29--1-.jpg
+3. 1797177412726-ba388c4dfb46-WhatsApp-Image-2026-12-10-at-14.00.28--4-.jpg
+4. 1797177423553-cc6d351ed72f-WhatsApp-Image-2026-12-10-at-14.00.28--1-.jpg
+5. 1797177425772-62df7246afe9-WhatsApp-Image-2026-12-10-at-14.00.28--2-.jpg
+6. 1797177427763-2844da194c12-WhatsApp-Image-2026-12-10-at-14.00.28--3-.jpg
+7. 1797177432474-a5b682c3496f-WhatsApp-Image-2026-12-10-at-14.00.28.jpg
+8. 1797177439103-36a50c0f8dd1-WhatsApp-Image-2026-12-10-at-14.00.29--3-.jpg
+9. 1797177441944-b72f15b21ca1-WhatsApp-Image-2026-12-10-at-14.00.29.jpg
+10. 1797177444055-c4e58c7448bb-WhatsApp-Image-2026-12-10-at-14.00.30.jpg
+
+Podés soltar fotos con cualquier nombre; al volver a correr sync:catalog se renombran solas.
+
+Después de agregar fotos, generá variantes livianas: npm run images:variants

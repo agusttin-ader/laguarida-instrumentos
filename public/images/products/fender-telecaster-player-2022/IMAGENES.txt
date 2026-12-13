@@ -1,0 +1,21 @@
+Producto: Fender Telecaster Player 2022.
+Carpeta: public/images/products/fender-telecaster-player-2022/
+
+Nombres que usa el sitio en local (generado por npm run sync:catalog):
+
+1. 1797175055017-03edae436088-WhatsApp-Image-2026-12-10-at-14.00.06.jpg
+2. 1797175087598-deca39a1e5e4-WhatsApp-Image-2026-12-10-at-14.00.07--1-.jpg
+3. 1797175104071-7b6df25f12a8-WhatsApp-Image-2026-12-10-at-14.00.06--1-.jpg
+4. 1797175129680-4890f300a151-WhatsApp-Image-2026-12-10-at-14.00.05--1-.jpg
+5. 1797175132219-67a28aad7c14-WhatsApp-Image-2026-12-10-at-14.00.05--2-.jpg
+6. 1797175134515-883a4cc2ee45-WhatsApp-Image-2026-12-10-at-14.00.05--3-.jpg
+7. 1797175136448-b87674a26165-WhatsApp-Image-2026-12-10-at-14.00.05.jpg
+8. 1797175139346-29f625b50cc9-WhatsApp-Image-2026-12-10-at-14.00.06--2-.jpg
+9. 1797175141176-2be345b43d1a-WhatsApp-Image-2026-12-10-at-14.00.06--3-.jpg
+10. 1797175143516-1f646f48c5cd-WhatsApp-Image-2026-12-10-at-14.00.06--4-.jpg
+11. 1797175145912-03edae436088-WhatsApp-Image-2026-12-10-at-14.00.06.jpg
+12. 1797175149660-75453144df5e-WhatsApp-Image-2026-12-10-at-14.00.07.jpg
+
+Podés soltar fotos con cualquier nombre; al volver a correr sync:catalog se renombran solas.
+
+Después de agregar fotos, generá variantes livianas: npm run images:variants

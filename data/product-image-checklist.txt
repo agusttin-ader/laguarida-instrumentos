@@ -1,3 +1,143 @@
+[valeton-gp-5]
+  public/images/products/valeton-gp-5/1797181528756-5ca5ed43fb0e-WhatsApp-Image-2026-12-10-at-14.03.50--4-.jpg
+  public/images/products/valeton-gp-5/1797181543672-fe0c404a6a6b-WhatsApp-Image-2026-12-10-at-14.03.50--1-.jpg
+  public/images/products/valeton-gp-5/1797181546151-c83fd88e808a-WhatsApp-Image-2026-12-10-at-14.03.50--2-.jpg
+  public/images/products/valeton-gp-5/1797181548575-137d3afb5d0c-WhatsApp-Image-2026-12-10-at-14.03.50--3-.jpg
+  public/images/products/valeton-gp-5/1797181552757-4463c1067661-WhatsApp-Image-2026-12-10-at-14.03.50.jpg
+  public/images/products/valeton-gp-5/1797181555512-84c22669ec83-WhatsApp-Image-2026-12-10-at-14.03.51.jpg
+
+[valeton-gp-200]
+  public/images/products/valeton-gp-200/1797181424120-6edf2d096fc5-WhatsApp-Image-2026-12-10-at-14.03.35--1-.jpg
+  public/images/products/valeton-gp-200/1797181442342-d787c907e2b5-WhatsApp-Image-2026-12-10-at-14.03.35--2-.jpg
+  public/images/products/valeton-gp-200/1797181444217-a0766b1db6c3-WhatsApp-Image-2026-12-10-at-14.03.35--3-.jpg
+  public/images/products/valeton-gp-200/1797181445770-e78f6bd7cf11-WhatsApp-Image-2026-12-10-at-14.03.35.jpg
+  public/images/products/valeton-gp-200/1797181447437-e12a0f0a3bd0-WhatsApp-Image-2026-12-10-at-14.03.36--1-.jpg
+  public/images/products/valeton-gp-200/1797181449572-9bbefece9514-WhatsApp-Image-2026-12-10-at-14.03.36.jpg
+
+[valeton-gp-50]
+  public/images/products/valeton-gp-50/1797181213275-b93b5c4e2c6f-WhatsApp-Image-2026-12-10-at-14.03.11.jpg
+  public/images/products/valeton-gp-50/1797181228382-81eb4109fab8-WhatsApp-Image-2026-12-10-at-14.03.12--1-.jpg
+  public/images/products/valeton-gp-50/1797181231201-d3468ee91899-WhatsApp-Image-2026-12-10-at-14.03.12--2-.jpg
+  public/images/products/valeton-gp-50/1797181233483-a601d957f014-WhatsApp-Image-2026-12-10-at-14.03.12--3-.jpg
+  public/images/products/valeton-gp-50/1797181235758-787a03ee6959-WhatsApp-Image-2026-12-10-at-14.03.12.jpg
+  public/images/products/valeton-gp-50/1797181238378-6cc256517d9f-WhatsApp-Image-2026-12-10-at-14.03.13.jpg
+
+[valeton-gp-150]
+  public/images/products/valeton-gp-150/1797179637488-ec611d9afe4d-WhatsApp-Image-2026-12-10-at-14.02.43--1-.jpg
+  public/images/products/valeton-gp-150/1797179646139-154c00a48ec2-WhatsApp-Image-2026-12-10-at-14.02.43.jpg
+  public/images/products/valeton-gp-150/1797179647673-84075eeadf68-WhatsApp-Image-2026-12-10-at-14.02.44--1-.jpg
+  public/images/products/valeton-gp-150/1797179649489-c0f99c409098-WhatsApp-Image-2026-12-10-at-14.02.44--2-.jpg
+  public/images/products/valeton-gp-150/1797179651031-25dcacc65277-WhatsApp-Image-2026-12-10-at-14.02.44--3-.jpg
+  public/images/products/valeton-gp-150/1797179652451-f46342a9f5a8-WhatsApp-Image-2026-12-10-at-14.02.44.jpg
+
+[strat-ldm]
+  public/images/products/strat-ldm/1797179062678-a59324307add-WhatsApp-Image-2026-12-10-at-14.02.04.jpg
+  public/images/products/strat-ldm/1797179081641-dcb926d0f7dc-WhatsApp-Image-2026-12-10-at-14.01.47.jpg
+  public/images/products/strat-ldm/1797179089650-09af42b5e23d-WhatsApp-Image-2026-12-10-at-14.02.03.jpg
+  public/images/products/strat-ldm/1797179106206-107927f93ad0-WhatsApp-Image-2026-12-10-at-14.01.37.jpg
+  public/images/products/strat-ldm/1797179108465-9fc5c9b87527-WhatsApp-Image-2026-12-10-at-14.01.46--1-.jpg
+  public/images/products/strat-ldm/1797179110268-3ab867cc0c51-WhatsApp-Image-2026-12-10-at-14.01.46--2-.jpg
+  public/images/products/strat-ldm/1797179112167-7b5e8c5c1f7a-WhatsApp-Image-2026-12-10-at-14.01.46--3-.jpg
+  public/images/products/strat-ldm/1797179114170-feb93fd07860-WhatsApp-Image-2026-12-10-at-14.01.46.jpg
+  public/images/products/strat-ldm/1797179115927-0c43bcccac28-WhatsApp-Image-2026-12-10-at-14.01.47--1-.jpg
+  public/images/products/strat-ldm/1797179117803-f90fffc710c5-WhatsApp-Image-2026-12-10-at-14.01.47--2-.jpg
+  public/images/products/strat-ldm/1797179119472-458711d56ce4-WhatsApp-Image-2026-12-10-at-14.01.47--3-.jpg
+  public/images/products/strat-ldm/1797179120997-f358e219e85f-WhatsApp-Image-2026-12-10-at-14.01.47--4-.jpg
+  public/images/products/strat-ldm/1797179125093-5c049c34136d-WhatsApp-Image-2026-12-10-at-14.01.48--1-.jpg
+
+[cort-aero-11]
+  public/images/products/cort-aero-11/1797176884495-dcca48ac2668-WhatsApp-Image-2026-12-10-at-14.00.29--2-.jpg
+  public/images/products/cort-aero-11/1797177405560-38fa3b97be04-WhatsApp-Image-2026-12-10-at-14.00.29--1-.jpg
+  public/images/products/cort-aero-11/1797177412726-ba388c4dfb46-WhatsApp-Image-2026-12-10-at-14.00.28--4-.jpg
+  public/images/products/cort-aero-11/1797177423553-cc6d351ed72f-WhatsApp-Image-2026-12-10-at-14.00.28--1-.jpg
+  public/images/products/cort-aero-11/1797177425772-62df7246afe9-WhatsApp-Image-2026-12-10-at-14.00.28--2-.jpg
+  public/images/products/cort-aero-11/1797177427763-2844da194c12-WhatsApp-Image-2026-12-10-at-14.00.28--3-.jpg
+  public/images/products/cort-aero-11/1797177432474-a5b682c3496f-WhatsApp-Image-2026-12-10-at-14.00.28.jpg
+  public/images/products/cort-aero-11/1797177439103-36a50c0f8dd1-WhatsApp-Image-2026-12-10-at-14.00.29--3-.jpg
+  public/images/products/cort-aero-11/1797177441944-b72f15b21ca1-WhatsApp-Image-2026-12-10-at-14.00.29.jpg
+  public/images/products/cort-aero-11/1797177444055-c4e58c7448bb-WhatsApp-Image-2026-12-10-at-14.00.30.jpg
+
+[fender-telecaster-player-2020]
+  public/images/products/fender-telecaster-player-2020/1797175974025-1da9c3ae5a91-WhatsApp-Image-2026-12-10-at-14.00.20--3-.jpg
+  public/images/products/fender-telecaster-player-2020/1797175984368-9262cfa6816e-WhatsApp-Image-2026-12-10-at-14.00.20--1-.jpg
+  public/images/products/fender-telecaster-player-2020/1797175992650-55433947ebfa-WhatsApp-Image-2026-12-10-at-14.00.20.jpg
+  public/images/products/fender-telecaster-player-2020/1797176003030-9d7c26d7273e-WhatsApp-Image-2026-12-10-at-14.00.18--1-.jpg
+  public/images/products/fender-telecaster-player-2020/1797176005064-0c494c06a257-WhatsApp-Image-2026-12-10-at-14.00.18.jpg
+  public/images/products/fender-telecaster-player-2020/1797176007105-a2e5c80c6911-WhatsApp-Image-2026-12-10-at-14.00.19--1-.jpg
+  public/images/products/fender-telecaster-player-2020/1797176009262-18fcdfaf0574-WhatsApp-Image-2026-12-10-at-14.00.19--2-.jpg
+  public/images/products/fender-telecaster-player-2020/1797176010726-48f789000152-WhatsApp-Image-2026-12-10-at-14.00.19--3-.jpg
+  public/images/products/fender-telecaster-player-2020/1797176012346-c1a5b28b3c2f-WhatsApp-Image-2026-12-10-at-14.00.19--4-.jpg
+  public/images/products/fender-telecaster-player-2020/1797176014399-d352a2875f3b-WhatsApp-Image-2026-12-10-at-14.00.19.jpg
+  public/images/products/fender-telecaster-player-2020/1797176019001-dbf51edefb9e-WhatsApp-Image-2026-12-10-at-14.00.20--2-.jpg
+  public/images/products/fender-telecaster-player-2020/1797176022668-a61661a01887-WhatsApp-Image-2026-12-10-at-14.00.20--4-.jpg
+
+[fender-telecaster-player-2022]
+  public/images/products/fender-telecaster-player-2022/1797175055017-03edae436088-WhatsApp-Image-2026-12-10-at-14.00.06.jpg
+  public/images/products/fender-telecaster-player-2022/1797175087598-deca39a1e5e4-WhatsApp-Image-2026-12-10-at-14.00.07--1-.jpg
+  public/images/products/fender-telecaster-player-2022/1797175104071-7b6df25f12a8-WhatsApp-Image-2026-12-10-at-14.00.06--1-.jpg
+  public/images/products/fender-telecaster-player-2022/1797175129680-4890f300a151-WhatsApp-Image-2026-12-10-at-14.00.05--1-.jpg
+  public/images/products/fender-telecaster-player-2022/1797175132219-67a28aad7c14-WhatsApp-Image-2026-12-10-at-14.00.05--2-.jpg
+  public/images/products/fender-telecaster-player-2022/1797175134515-883a4cc2ee45-WhatsApp-Image-2026-12-10-at-14.00.05--3-.jpg
+  public/images/products/fender-telecaster-player-2022/1797175136448-b87674a26165-WhatsApp-Image-2026-12-10-at-14.00.05.jpg
+  public/images/products/fender-telecaster-player-2022/1797175139346-29f625b50cc9-WhatsApp-Image-2026-12-10-at-14.00.06--2-.jpg
+  public/images/products/fender-telecaster-player-2022/1797175141176-2be345b43d1a-WhatsApp-Image-2026-12-10-at-14.00.06--3-.jpg
+  public/images/products/fender-telecaster-player-2022/1797175143516-1f646f48c5cd-WhatsApp-Image-2026-12-10-at-14.00.06--4-.jpg
+  public/images/products/fender-telecaster-player-2022/1797175145912-03edae436088-WhatsApp-Image-2026-12-10-at-14.00.06.jpg
+  public/images/products/fender-telecaster-player-2022/1797175149660-75453144df5e-WhatsApp-Image-2026-12-10-at-14.00.07.jpg
+
+[epiphone-sg-g-400]
+  public/images/products/epiphone-sg-g-400/1797173988413-d1194ec0d1c6-WhatsApp-Image-2026-12-10-at-13.59.56--1-.jpg
+  public/images/products/epiphone-sg-g-400/1797174021773-5fcbaa52713b-WhatsApp-Image-2026-12-10-at-13.59.56--2-.jpg
+  public/images/products/epiphone-sg-g-400/1797174161971-6ee023948e90-WhatsApp-Image-2026-12-10-at-13.59.56--3-.jpg
+  public/images/products/epiphone-sg-g-400/1797174163848-6fc0c155f52e-WhatsApp-Image-2026-12-10-at-13.59.56.jpg
+  public/images/products/epiphone-sg-g-400/1797174165883-3230a65fc6cc-WhatsApp-Image-2026-12-10-at-13.59.57--1-.jpg
+  public/images/products/epiphone-sg-g-400/1797174167683-bd19754d4b90-WhatsApp-Image-2026-12-10-at-13.59.57--2-.jpg
+  public/images/products/epiphone-sg-g-400/1797174169881-3e9b07b4477a-WhatsApp-Image-2026-12-10-at-13.59.57.jpg
+  public/images/products/epiphone-sg-g-400/1797174172092-e78b49e9fe54-WhatsApp-Image-2026-12-10-at-13.59.58--1-.jpg
+  public/images/products/epiphone-sg-g-400/1797174174203-dc1f5812ebf2-WhatsApp-Image-2026-12-10-at-13.59.58.jpg
+
+[fender-stratocaster-player-series-hss-plus-top]
+  public/images/products/fender-stratocaster-player-series-hss-plus-top/1797172832726-e824cfc4d964-WhatsApp-Image-2026-12-10-at-13.59.45--1-.jpg
+  public/images/products/fender-stratocaster-player-series-hss-plus-top/1797172850225-1db14a77ba68-WhatsApp-Image-2026-12-10-at-13.59.45.jpg
+  public/images/products/fender-stratocaster-player-series-hss-plus-top/1797172856278-4a0019c78431-WhatsApp-Image-2026-12-10-at-13.59.45--4-.jpg
+  public/images/products/fender-stratocaster-player-series-hss-plus-top/1797172863441-74abf9f51dc3-WhatsApp-Image-2026-12-10-at-13.59.45--2-.jpg
+  public/images/products/fender-stratocaster-player-series-hss-plus-top/1797172865852-35c6c9081d16-WhatsApp-Image-2026-12-10-at-13.59.45--3-.jpg
+  public/images/products/fender-stratocaster-player-series-hss-plus-top/1797172873058-a26360704b11-WhatsApp-Image-2026-12-10-at-13.59.46--1-.jpg
+  public/images/products/fender-stratocaster-player-series-hss-plus-top/1797172875408-8c1fbd25d8a1-WhatsApp-Image-2026-12-10-at-13.59.46--2-.jpg
+  public/images/products/fender-stratocaster-player-series-hss-plus-top/1797172877870-650f7bc24d27-WhatsApp-Image-2026-12-10-at-13.59.46--3-.jpg
+  public/images/products/fender-stratocaster-player-series-hss-plus-top/1797172879790-cecab01cb4ad-WhatsApp-Image-2026-12-10-at-13.59.46--4-.jpg
+  public/images/products/fender-stratocaster-player-series-hss-plus-top/1797172882189-012dc2cd5a25-WhatsApp-Image-2026-12-10-at-13.59.46.jpg
+  public/images/products/fender-stratocaster-player-series-hss-plus-top/1797172883945-94f575ed9e90-WhatsApp-Image-2026-12-10-at-13.59.47--1-.jpg
+  public/images/products/fender-stratocaster-player-series-hss-plus-top/1797172886159-e8b70f716f97-WhatsApp-Image-2026-12-10-at-13.59.47.jpg
+
+[fender-stratocaster-std-mim-2007]
+  public/images/products/fender-stratocaster-std-mim-2007/1797172372264-83e00ca751a1-WhatsApp-Image-2026-12-10-at-13.59.24--3-.jpg
+  public/images/products/fender-stratocaster-std-mim-2007/1797172381030-c33288533d40-WhatsApp-Image-2026-12-10-at-13.59.24.jpg
+  public/images/products/fender-stratocaster-std-mim-2007/1797172385635-28bbce1c2b80-WhatsApp-Image-2026-12-10-at-13.59.25--4-.jpg
+  public/images/products/fender-stratocaster-std-mim-2007/1797172394081-5df209702bae-WhatsApp-Image-2026-12-10-at-13.59.24--1-.jpg
+  public/images/products/fender-stratocaster-std-mim-2007/1797172397372-fef64ad2f9b8-WhatsApp-Image-2026-12-10-at-13.59.24--2-.jpg
+  public/images/products/fender-stratocaster-std-mim-2007/1797172401091-c560fcee1c2b-WhatsApp-Image-2026-12-10-at-13.59.24--4-.jpg
+  public/images/products/fender-stratocaster-std-mim-2007/1797172411367-35ff4bccf584-WhatsApp-Image-2026-12-10-at-13.59.25--1-.jpg
+  public/images/products/fender-stratocaster-std-mim-2007/1797172414063-d93d861f3ead-WhatsApp-Image-2026-12-10-at-13.59.25--2-.jpg
+  public/images/products/fender-stratocaster-std-mim-2007/1797172417589-763423011054-WhatsApp-Image-2026-12-10-at-13.59.25--5-.jpg
+  public/images/products/fender-stratocaster-std-mim-2007/1797172417917-136d065b1842-WhatsApp-Image-2026-12-10-at-13.59.25--3-.jpg
+  public/images/products/fender-stratocaster-std-mim-2007/1797172420220-294896faccf6-WhatsApp-Image-2026-12-10-at-13.59.25.jpg
+  public/images/products/fender-stratocaster-std-mim-2007/1797172422797-8f90896852be-WhatsApp-Image-2026-12-10-at-13.59.26--1-.jpg
+  public/images/products/fender-stratocaster-std-mim-2007/1797172425521-92bc68ff2843-WhatsApp-Image-2026-12-10-at-13.59.26.jpg
+
+[fender-am-professional-classic-2025]
+  public/images/products/fender-am-professional-classic-2025/1797171734832-d93b502c9d66-WhatsApp-Image-2026-12-10-at-13.59.10--2-.jpg
+  public/images/products/fender-am-professional-classic-2025/1797171765206-98b8cc5deba7-WhatsApp-Image-2026-12-10-at-13.59.09--2-.jpg
+  public/images/products/fender-am-professional-classic-2025/1797171772975-93ee5d6b2f39-WhatsApp-Image-2026-12-10-at-13.59.10--1-.jpg
+  public/images/products/fender-am-professional-classic-2025/1797171825831-60d7f57a98ec-WhatsApp-Image-2026-12-10-at-13.59.06--1-.jpg
+  public/images/products/fender-am-professional-classic-2025/1797171829066-7d4ba927235d-WhatsApp-Image-2026-12-10-at-13.59.06.jpg
+  public/images/products/fender-am-professional-classic-2025/1797171832397-a16d960d126e-WhatsApp-Image-2026-12-10-at-13.59.09--1-.jpg
+  public/images/products/fender-am-professional-classic-2025/1797171834928-03a9a99ef3ab-WhatsApp-Image-2026-12-10-at-13.59.09--3-.jpg
+  public/images/products/fender-am-professional-classic-2025/1797171837515-560b7137d0e8-WhatsApp-Image-2026-12-10-at-13.59.09--4-.jpg
+  public/images/products/fender-am-professional-classic-2025/1797171840744-040b04c5d5ef-WhatsApp-Image-2026-12-10-at-13.59.09.jpg
+  public/images/products/fender-am-professional-classic-2025/1797171844520-c03b6c39d79f-WhatsApp-Image-2026-12-10-at-13.59.10--3-.jpg
+  public/images/products/fender-am-professional-classic-2025/1797171847739-ad7da48bc90d-WhatsApp-Image-2026-12-10-at-13.59.10.jpg
+
 [epiphone-les-paul-custom-pro-2012]
   public/images/products/epiphone-les-paul-custom-pro-2012/1782529985456-08cd17d1af33-WhatsApp-Image-2026-06-26-at-20.03.01--3-.jpg
   public/images/products/epiphone-les-paul-custom-pro-2012/1782530012861-94e0aa902d65-WhatsApp-Image-2026-06-26-at-20.03.00--1-.jpg
@@ -18,27 +158,6 @@
   public/images/products/fender-telecaster-am-std-2012/1782529516000-61fe870348ff-WhatsApp-Image-2026-06-26-at-19.59.52--1-.jpg
   public/images/products/fender-telecaster-am-std-2012/1782529519169-07cde1b5ab33-WhatsApp-Image-2026-06-26-at-19.59.53--2-.jpg
   public/images/products/fender-telecaster-am-std-2012/1782529521786-23b735095863-WhatsApp-Image-2026-06-26-at-19.59.53.jpg
-
-[fender-stratocaster-player-series-hsh-2018]
-  public/images/products/fender-stratocaster-player-series-hsh-2018/1780604240380-c69631ca461d-8d6c9645-4ab6-4d89-86de-ba0c9dc218d4.jpg
-  public/images/products/fender-stratocaster-player-series-hsh-2018/1780604269041-a2d75f54eb75-4f9e8b44-3f86-4895-ab86-eac8fdb98b3d.jpg
-  public/images/products/fender-stratocaster-player-series-hsh-2018/1780604272032-4d0c4a1563e0-5ce1855c-c5c1-4ee4-be20-40e2b8152dbd.jpg
-  public/images/products/fender-stratocaster-player-series-hsh-2018/1780604275540-89bfb3499930-c9100c3d-4163-486d-b383-6325f058a856.jpg
-  public/images/products/fender-stratocaster-player-series-hsh-2018/1780604278291-4c2d3061828a-4a766d98-d24d-44c1-97e7-1c625bd5c2af.jpg
-  public/images/products/fender-stratocaster-player-series-hsh-2018/1780604282291-340510caaaa6-5eaefa29-0199-4c47-b65c-6a833214537a.jpg
-  public/images/products/fender-stratocaster-player-series-hsh-2018/1780604285590-c80f776b2008-e9ed2721-733e-4e89-8133-33588b79d7a7.jpg
-  public/images/products/fender-stratocaster-player-series-hsh-2018/1780604288985-82bfa48c794a-768d2fd9-d5d4-4793-85d0-aebfc01548e6.jpg
-  public/images/products/fender-stratocaster-player-series-hsh-2018/1780604292420-a6d7c03e8b0f-f91c90df-e1ce-405f-abba-7ac28314afd4.jpg
-
-[gibson-sg-standard-2011]
-  public/images/products/gibson-sg-standard-2011/1780602860223-6c19dd88affb-4e857118-a21f-4cf0-aad8-2f52a91a643b.jpg
-  public/images/products/gibson-sg-standard-2011/1780602892202-1353ae2d9ed5-7ec81c8a-9fe5-4a5f-acef-571391823e79.jpg
-  public/images/products/gibson-sg-standard-2011/1780602894994-a6a807f1a327-e1a87df6-33a5-4315-9545-3d3570d31aa6.jpg
-  public/images/products/gibson-sg-standard-2011/1780602898208-5dabbd3134ea-661c651f-8858-4dc6-b38c-e3ec7f26a7a1.jpg
-  public/images/products/gibson-sg-standard-2011/1780602900690-2918b7e376de-81b9e34d-b676-4865-8162-86786dd9bbb6.jpg
-  public/images/products/gibson-sg-standard-2011/1780602904476-8f41a2d3092d-dccb52f8-1bdd-4f89-8caf-c9687d7ee23b.jpg
-  public/images/products/gibson-sg-standard-2011/1780602907418-3104ce3eaf1a-c768ddb1-51b2-4aed-bb23-504c651494e0.jpg
-  public/images/products/gibson-sg-standard-2011/1780602911365-0796e87a2da8-4441c2cd-1852-4a9e-b6f2-6e3d9a5e4120.jpg
 
 [taylor-214-ce]
   public/images/products/taylor-214-ce/1778453572699-7390-15d08dc2-2a8d-46f3-b3a3-761b78a9f3e9.jpeg
