@@ -381,7 +381,7 @@
     "weight": null,
     "low_cost": false,
     "currency": "USD",
-    "listing_status": "available",
+    "listing_status": "reserved",
     "highlights": null,
     "description_en": null
   },

@@ -1,6 +1,6 @@
 # Backup local de productos
 
-En desarrollo (por defecto) y en contingencia, la app usa `data/products-backup.json`.
+En desarrollo y en producción, la tienda usa `data/products-backup.json` (sin leer Supabase en cada visita). Actualizá desde Supabase con `npm run sync:catalog` y publicá con git push / deploy.
 
 Actualizar desde Supabase: `npm run sync:catalog` — también crea `public/images/products/<slug>/`, descarga fotos y renombra sueltas (ver [docs/GUIA-CATALOGO.md](../docs/GUIA-CATALOGO.md)).
 
