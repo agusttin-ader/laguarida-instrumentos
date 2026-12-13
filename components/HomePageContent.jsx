@@ -34,7 +34,7 @@ export default function HomePageContent({ featuredProducts = [] }) {
         id="seleccion-destacada"
         aria-labelledby="destacados-heading"
         variant="fade-up"
-        className="w-full border-t border-white/[0.06] bg-gradient-to-b from-[var(--dark-bg-page)] via-[var(--dark-bg-page)] to-[var(--dark-bg-page)] pt-5 sm:pt-7 md:pt-8 pb-2 sm:pb-3 md:pb-4"
+        className="home-section home-section--featured w-full border-t border-white/[0.06] pt-6 sm:pt-9 md:pt-11 pb-4 sm:pb-6 md:pb-8"
       >
         <FeaturedSelection items={featuredProducts} />
       </FadeInView>
@@ -44,7 +44,7 @@ export default function HomePageContent({ featuredProducts = [] }) {
         id="marcas"
         aria-labelledby="marcas-heading"
         variant="fade-up"
-        className={`${homeSectionShellClass} home-below-hero-band pt-1 pb-4 sm:pb-6 md:pb-7 md:pt-2 border-t border-white/[0.06]`}
+        className={`${homeSectionShellClass} home-section home-below-hero-band border-t border-white/[0.06] pt-6 pb-6 sm:pt-8 sm:pb-8 md:pt-10 md:pb-10`}
       >
         <HomeBrandGrid />
       </FadeInView>

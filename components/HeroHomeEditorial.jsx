@@ -41,22 +41,28 @@ export default function HeroHomeEditorial() {
           sources={sources}
           fetchPriority="high"
         />
+        <div className="home-hero__scrim" aria-hidden />
       </div>
 
       <div
-        className={`${layoutShellClassName} home-hero__content home-hero__content--motion relative z-[1] flex min-h-[100svh] min-h-[100dvh] w-full flex-col justify-center px-4 pb-[max(1.5rem,env(safe-area-inset-bottom))] pt-[calc(var(--site-header-h,var(--mobile-header-h,4rem))+0.75rem)] sm:px-5 md:px-8 lg:px-10 xl:px-12`}
+        className={`${layoutShellClassName} home-hero__content home-hero__content--motion relative z-[2] flex min-h-[100svh] min-h-[100dvh] w-full flex-col justify-center px-4 pb-[max(1.75rem,env(safe-area-inset-bottom))] pt-[calc(var(--site-header-h,var(--mobile-header-h,4rem))+0.85rem)] sm:px-5 md:px-8 lg:px-10 xl:px-12`}
       >
-        <p className="hero-kicker mb-2.5 sm:mb-3">La Guarida</p>
+        <p className="hero-kicker mb-3 sm:mb-4">Instrumentos seleccionados</p>
         <h1
           id="home-hero"
-          className="max-w-3xl font-display text-[clamp(1.95rem,5.8vw,3.35rem)] font-bold leading-[1.1] tracking-tight text-white"
+          className="max-w-[11ch] font-display text-[clamp(2.35rem,7.2vw,4.35rem)] font-semibold leading-[0.98] tracking-[-0.03em] text-white"
         >
           Tu refugio del buen sonido
         </h1>
-        <p className="hero-lead mt-4 max-w-lg sm:mt-5">
-          Guitarras, bajos y accesorios con stock actualizado y asesoramiento directo.
+        <p className="hero-lead mt-5 max-w-[28rem] text-[1.02rem] leading-[1.65] sm:mt-6 sm:text-[1.125rem]">
+          Guitarras, pedaleras y accesorios con stock real. Asesoramiento directo antes de decidir.
         </p>
-        <div className="mt-8 flex flex-wrap items-center gap-3 sm:mt-9">
+        <p className="home-hero__trust mt-6 sm:mt-7" aria-label="Ventajas de la tienda">
+          <span>Stock actualizado</span>
+          <span>Asesoramiento</span>
+          <span>Envíos en Argentina</span>
+        </p>
+        <div className="home-hero__actions mt-9 flex flex-wrap items-center gap-3 sm:mt-10 sm:gap-3.5">
           <Button href="/catalogo">
             Ver catálogo
             <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden>
@@ -68,6 +74,12 @@ export default function HeroHomeEditorial() {
           </Button>
         </div>
       </div>
+      <a href="#seleccion-destacada" className="home-hero__scroll no-custom-btn" aria-label="Ir a novedades">
+        <span>Explorar</span>
+        <svg width="12" height="18" viewBox="0 0 12 18" fill="none" aria-hidden>
+          <path d="M6 1v14M1 10.5 6 16l5-5.5" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+      </a>
     </div>
   )
 }

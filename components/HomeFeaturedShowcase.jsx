@@ -19,7 +19,7 @@ import { SITE_MARK_SRC } from '../lib/branding/logo'
 const HOME_PICK_COUNT = 3
 const EDITORIAL_IMAGE_SIZES = '(max-width: 767px) 100vw, 50vw'
 
-function excerptDescription(text, maxLen = 260) {
+function excerptDescription(text, maxLen = 168) {
   if (!text) return ''
   const clean = String(text).replace(/\s+/g, ' ').trim()
   const first = clean.split(/\n\n/)[0] || clean
@@ -52,11 +52,11 @@ function EditorialBlock({ item, index, reversed = false }) {
     >
       <Link
         href={href}
-        className="no-custom-btn no-custom-btn--flat home-featured-editorial__link grid w-full grid-cols-1 md:grid-cols-2 md:min-h-[540px] lg:min-h-[580px] focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--vintage-gold)] focus-visible:ring-inset"
+        className="no-custom-btn no-custom-btn--flat home-featured-editorial__link home-featured-editorial__link--card grid w-full grid-cols-1 md:grid-cols-[1.08fr_0.92fr] md:min-h-[500px] lg:min-h-[540px] focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--vintage-gold)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--dark-bg-page)]"
         aria-label={getProductViewLinkAriaLabel(p)}
       >
         <div
-          className={`home-featured-editorial__image relative order-1 min-h-[360px] max-md:min-h-[min(62vw,380px)] overflow-hidden bg-[var(--dark-surface-2)] md:min-h-0 md:h-full ${reversed ? 'md:order-2' : 'md:order-1'}`}
+          className={`home-featured-editorial__image relative order-1 min-h-[320px] max-md:min-h-[min(58vw,340px)] overflow-hidden md:min-h-0 md:h-full ${reversed ? 'md:order-2' : 'md:order-1'}`}
         >
           {displayUrl ? (
             <ImageWithSkeleton
@@ -68,7 +68,7 @@ function EditorialBlock({ item, index, reversed = false }) {
               sizes={EDITORIAL_IMAGE_SIZES}
               priority={index === 0}
               loading={index === 0 ? 'eager' : 'lazy'}
-              imgClassName="object-cover object-[center_55%] sm:object-[center_60%] md:object-[center_65%]"
+              imgClassName="object-contain object-center p-4 sm:p-5 md:p-8"
               disableClientPreview
             />
           ) : (
@@ -83,44 +83,39 @@ function EditorialBlock({ item, index, reversed = false }) {
         </div>
 
         <div
-          className={`home-featured-editorial__content order-2 flex flex-col justify-center bg-[var(--dark-bg-card)] px-5 py-7 max-md:px-4 max-md:py-6 md:px-10 md:py-12 lg:px-14 xl:px-20 ${reversed ? 'md:order-1' : 'md:order-2'}`}
+          className={`home-featured-editorial__content order-2 flex flex-col justify-center px-5 py-7 max-md:px-4 max-md:py-6 md:px-10 md:py-12 lg:px-12 xl:px-16 ${reversed ? 'md:order-1' : 'md:order-2'}`}
         >
-          {specs.length > 0 ? (
-            <p className="mb-4 flex flex-wrap gap-2">
-              {specs.map((s) => (
-                <span
-                  key={s}
-                  className="rounded-md border border-white/10 bg-white/[0.04] px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-[var(--dark-muted)]"
-                >
-                  {s}
-                </span>
-              ))}
-            </p>
-          ) : null}
-
           {brandLogo ? (
             <img
               src={brandLogo.src}
               alt={brandLogo.label}
               className="home-featured-editorial__brand-logo"
             />
-          ) : null}
+          ) : (
+            <p className="home-featured-editorial__kicker">Selección del día</p>
+          )}
 
-          <h3 className="text-[clamp(1.35rem,2.8vw,2rem)] font-bold leading-[1.12] tracking-tight text-[var(--dark-text-primary)]">
+          <h3 className="mt-3 font-display text-[clamp(1.45rem,2.6vw,2.15rem)] font-semibold leading-[1.08] tracking-[-0.02em] text-[var(--dark-text-primary)]">
             {displayTitle}
           </h3>
 
+          {specs.length > 0 ? (
+            <p className="home-featured-editorial__meta mt-3">
+              {specs.join(' · ')}
+            </p>
+          ) : null}
+
           {p.price ? (
-            <p className="price-highlight mt-3 text-base font-semibold sm:text-lg">{formatPriceDisplay(p.price)}</p>
+            <p className="price-highlight mt-4 text-[1.05rem] font-semibold tracking-tight sm:text-lg">{formatPriceDisplay(p.price)}</p>
           ) : null}
 
           {description ? (
-            <p className="mt-4 max-w-xl text-sm leading-relaxed text-[var(--dark-text-secondary)] sm:mt-5 sm:text-base">
+            <p className="home-featured-editorial__excerpt mt-4 max-w-md">
               {description}
             </p>
           ) : null}
 
-          <div className="mt-7 sm:mt-8">
+          <div className="mt-8 sm:mt-9">
             <span className="home-featured-editorial__cta">
               {viewCtaLabel}
               <svg className="icon-accent-gold h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden>
@@ -173,7 +168,7 @@ export default function HomeFeaturedShowcase({ items = [], loading = false }) {
   }
 
   return (
-    <ProductGridMotion className="home-featured-editorial product-grid--enter product-grid--slow-enter w-full">
+    <ProductGridMotion className="home-featured-editorial product-grid--enter product-grid--slow-enter mx-auto w-full max-w-[min(100%,82rem)] px-4 sm:px-5 md:px-8 lg:px-10 min-[1920px]:px-12">
       {picks.map((item, idx) => (
         <EditorialBlock key={item.slug || item.id || idx} item={item} index={idx} reversed={idx === 1} />
       ))}

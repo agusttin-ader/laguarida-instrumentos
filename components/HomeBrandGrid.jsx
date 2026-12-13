@@ -133,7 +133,7 @@ export default function HomeBrandGrid() {
               aria-hidden
             />
             <p className="section-kicker-minimal">Marcas que manejamos</p>
-            <h2 id="marcas-heading" className="section-heading-editorial mt-2 max-w-xs lg:max-w-sm">
+            <h2 id="marcas-heading" className="section-heading-editorial section-underline-ocre mt-2 max-w-xs lg:max-w-sm">
               Elegí por marca
             </h2>
             <p className="mt-3 max-w-sm text-sm leading-relaxed text-[var(--dark-muted)] sm:text-[15px] lg:mt-4">

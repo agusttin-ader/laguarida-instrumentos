@@ -187,9 +187,16 @@ button:not(.no-custom-btn):active {
     animation: home-hero-line-in 1.15s var(--motion-ease-premium) 0.54s both;
   }
 
-  .home-hero__content--motion > .mt-8,
-  .home-hero__content--motion > .mt-9 {
-    animation: home-hero-line-in 1.15s var(--motion-ease-premium) 0.72s both;
+  .home-hero__content--motion > .home-hero__trust {
+    animation: home-hero-line-in 1.15s var(--motion-ease-premium) 0.64s both;
+  }
+
+  .home-hero__scroll {
+    animation: home-hero-line-in 1.2s var(--motion-ease-premium) 1.05s both;
+  }
+
+  .home-hero__content--motion > .home-hero__actions {
+    animation: home-hero-line-in 1.15s var(--motion-ease-premium) 0.78s both;
   }
 
   .page-home .home-hero__photo-sharp {

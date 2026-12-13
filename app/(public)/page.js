@@ -1,7 +1,7 @@
 import '../../styles/home.css'
 import HomePageContent from '../../components/HomePageContent'
 import { HOME_HERO_VARIANTS } from '../../lib/homeHeroImage'
-import { getWeeklyFeaturedExpensiveProducts } from '../../lib/data/homeFeaturedExpensive'
+import { getDailyFeaturedProducts } from '../../lib/data/homeFeaturedExpensive'
 import { absoluteUrl } from '../../lib/siteUrl'
 
 export const revalidate = 600
@@ -32,7 +32,7 @@ export const metadata = {
 }
 
 export default function Page() {
-  const featuredProducts = getWeeklyFeaturedExpensiveProducts()
+  const featuredProducts = getDailyFeaturedProducts()
 
   return (
     <>
