@@ -13,11 +13,11 @@ const GALLERY_MAIN_SIZES =
 const GALLERY_THUMB_SIZES =
   '(max-width:1023px) 50vw, (max-width:1279px) 28vw, (max-width:1919px) min(28vw, 520px), (max-width:2559px) min(26vw, 620px), min(24vw, 720px)'
 const DESKTOP_GALLERY_QUERY = '(min-width: 1024px)'
-/** Ficha desktop: producto entero centrado (fotos verticales / pedal, etc.). */
+/** Ficha desktop: llena el marco (editorial); encuadre centrado para recortar poco. */
 const DESKTOP_GALLERY_IMG =
-  'object-contain object-center p-3 sm:p-4 md:p-5'
+  'object-cover object-[center_45%] sm:object-[center_42%]'
 const DESKTOP_THUMB_IMG =
-  'object-contain object-center p-2 sm:p-3'
+  'object-cover object-center'
 
 function displayMain(url) {
   return imageService.forDisplay(url, 'galleryMain') || url
@@ -41,7 +41,7 @@ function DesktopSideThumb({ url, index, altBase }) {
       fallbackSrc={url}
       alt={altBase ? `${altBase} — imagen ${index + 1}` : `Imagen ${index + 1}`}
       fill
-      className={DESKTOP_THUMB_IMG}
+      imgClassName={DESKTOP_THUMB_IMG}
       sizes={GALLERY_THUMB_SIZES}
       qualityPreset="galleryThumb"
       loading="lazy"

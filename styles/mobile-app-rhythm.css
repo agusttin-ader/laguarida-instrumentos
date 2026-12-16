@@ -24,7 +24,10 @@
   body.page-catalog main,
   body.page-favoritos main,
   body.page-legal main {
-    padding-bottom: max(3.25rem, calc(2.5rem + env(safe-area-inset-bottom, 0px))) !important;
+    padding-bottom: max(
+      3.25rem,
+      calc(2.5rem + env(safe-area-inset-bottom, 0px))
+    ) !important;
   }
 
   body.page-product main {

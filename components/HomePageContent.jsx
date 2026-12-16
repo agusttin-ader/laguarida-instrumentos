@@ -1,12 +1,12 @@
-import dynamic from 'next/dynamic'
-import { homeSectionShellClass } from '../lib/layoutShell'
-import FadeInView from './motion/FadeInView'
-import HeroHomeEditorial from './HeroHomeEditorial'
-import FeaturedSelection from './FeaturedSelection'
-import HomeBrandGrid from './HomeBrandGrid'
-import About from './About'
+import dynamic from "next/dynamic";
+import { homeSectionShellClass } from "../lib/layoutShell";
+import FadeInView from "./motion/FadeInView";
+import HeroHomeEditorial from "./HeroHomeEditorial";
+import FeaturedSelection from "./FeaturedSelection";
+import HomeBrandGrid from "./HomeBrandGrid";
+import About from "./About";
 
-const FaqSection = dynamic(() => import('./FaqSection'), {
+const FaqSection = dynamic(() => import("./FaqSection"), {
   loading: () => (
     <div className={`${homeSectionShellClass} min-h-[12rem]`} aria-hidden>
       <div className="mx-auto max-w-3xl space-y-3 px-4 sm:px-5 md:px-8">
@@ -16,7 +16,7 @@ const FaqSection = dynamic(() => import('./FaqSection'), {
       </div>
     </div>
   ),
-})
+});
 
 export default function HomePageContent({ featuredProducts = [] }) {
   return (
@@ -55,8 +55,9 @@ export default function HomePageContent({ featuredProducts = [] }) {
         className={`${homeSectionShellClass} home-below-hero-band pt-0 pb-3 sm:pb-5 md:pb-6 max-[767px]:pb-0`}
       >
         <p className="sr-only">
-          La Guarida es una tienda especializada en guitarras, bajos y accesorios. Ofrecemos instrumentos
-          seleccionados, asesoramiento profesional y envíos dentro de Argentina.
+          La Guarida es una tienda especializada en guitarras, bajos y
+          accesorios. Ofrecemos instrumentos seleccionados, asesoramiento
+          profesional y envíos dentro de Argentina.
         </p>
 
         <About compactTop />
@@ -69,5 +70,5 @@ export default function HomePageContent({ featuredProducts = [] }) {
         <FaqSection />
       </FadeInView>
     </>
-  )
+  );
 }

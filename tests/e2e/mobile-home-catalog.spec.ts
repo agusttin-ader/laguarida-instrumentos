@@ -19,7 +19,7 @@ test.describe('Mobile home catalog subviews', () => {
     await expect(page.getByRole('button', { name: 'Ver catálogo completo' })).toBeVisible()
   })
 
-  test('low cost catalog shows volver and hides seleccion section', async ({ page }) => {
+  test('low cost catalog shows volver and restores marcas section', async ({ page }) => {
     await page.goto(`${BASE_URL}/`, { waitUntil: 'networkidle' })
 
     const lowCostBtn = page.getByRole('button', { name: 'Ver catálogo Low cost completo' })
@@ -30,9 +30,9 @@ test.describe('Mobile home catalog subviews', () => {
 
     await lowCostBtn.click()
     await expect(page.getByRole('button', { name: 'Volver al home' })).toBeVisible()
-    await expect(page.locator('#seleccion-destacada')).toBeHidden()
+    await expect(page.locator('#marcas')).toBeHidden()
 
     await page.getByRole('button', { name: 'Volver al home' }).click()
-    await expect(page.locator('#seleccion-destacada')).toBeVisible()
+    await expect(page.locator('#marcas')).toBeVisible()
   })
 })

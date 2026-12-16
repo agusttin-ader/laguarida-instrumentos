@@ -22,7 +22,8 @@
 }
 
 .filter-grid-updating {
-  animation: filter-grid-crossfade var(--motion-fast) var(--motion-ease-fluid) both;
+  animation: filter-grid-crossfade var(--motion-fast) var(--motion-ease-fluid)
+    both;
   pointer-events: none;
 }
 
@@ -48,7 +49,8 @@ main > section {
 }
 
 .page-route-enter {
-  animation: page-route-fade-in var(--motion-slow) var(--motion-ease-premium) both;
+  animation: page-route-fade-in var(--motion-slow) var(--motion-ease-premium)
+    both;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -99,11 +101,15 @@ main > section {
 }
 /* Catálogo editorial: casi sin sombra; el hover global añade una muy suave */
 .card-editorial.card-interactive {
-  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.04), 0 8px 24px rgba(0, 0, 0, 0.14) !important;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.04),
+    0 8px 24px rgba(0, 0, 0, 0.14) !important;
   border: 1px solid var(--dark-border);
 }
 .card-editorial.card-interactive:hover {
-  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.06), 0 14px 32px rgba(0, 0, 0, 0.2) !important;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.06),
+    0 14px 32px rgba(0, 0, 0, 0.2) !important;
   border-color: rgba(var(--palette-sand-rgb), 0.22);
 }
 
@@ -191,16 +197,13 @@ button:not(.no-custom-btn):active {
     animation: home-hero-line-in 1.15s var(--motion-ease-premium) 0.64s both;
   }
 
-  .home-hero__scroll {
-    animation: home-hero-line-in 1.2s var(--motion-ease-premium) 1.05s both;
-  }
-
   .home-hero__content--motion > .home-hero__actions {
     animation: home-hero-line-in 1.15s var(--motion-ease-premium) 0.78s both;
   }
 
   .page-home .home-hero__photo-sharp {
-    animation: home-hero-photo-in 1.6s cubic-bezier(0.12, 0.72, 0.18, 1) 0.08s both;
+    animation: home-hero-photo-in 1.6s cubic-bezier(0.12, 0.72, 0.18, 1) 0.08s
+      both;
   }
 }
 

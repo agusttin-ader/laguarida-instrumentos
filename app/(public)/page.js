@@ -1,38 +1,38 @@
-import '../../styles/home.css'
-import HomePageContent from '../../components/HomePageContent'
-import { HOME_HERO_VARIANTS } from '../../lib/homeHeroImage'
-import { getDailyFeaturedProducts } from '../../lib/data/homeFeaturedExpensive'
-import { absoluteUrl } from '../../lib/siteUrl'
+import "../../styles/home.css";
+import HomePageContent from "../../components/HomePageContent";
+import { HOME_HERO_VARIANTS } from "../../lib/homeHeroImage";
+import { getDailyFeaturedProducts } from "../../lib/data/homeFeaturedExpensive";
+import { absoluteUrl } from "../../lib/siteUrl";
 
-export const revalidate = 600
+export const revalidate = 600;
 
 export const metadata = {
-  title: 'La Guarida — Guitarras e Instrumentos en Argentina',
+  title: "La Guarida — Guitarras e Instrumentos en Argentina",
   description:
-    'Tienda de guitarras e instrumentos musicales en Argentina. Stock real, asesoramiento profesional y atención personalizada. Guitarras, bajos, amplificadores y accesorios.',
+    "Tienda de guitarras e instrumentos musicales en Argentina. Stock real, asesoramiento profesional y atención personalizada. Guitarras, bajos, amplificadores y accesorios.",
   keywords: [
-    'guitarras Argentina',
-    'instrumentos musicales',
-    'tienda de guitarras',
-    'guitarras eléctricas',
-    'bajos',
-    'La Guarida',
-    'La Guarida Instrumentos',
+    "guitarras Argentina",
+    "instrumentos musicales",
+    "tienda de guitarras",
+    "guitarras eléctricas",
+    "bajos",
+    "La Guarida",
+    "La Guarida Instrumentos",
   ],
   alternates: {
-    canonical: absoluteUrl('/'),
+    canonical: absoluteUrl("/"),
   },
   openGraph: {
-    title: 'La Guarida — Guitarras e Instrumentos en Argentina',
+    title: "La Guarida — Guitarras e Instrumentos en Argentina",
     description:
-      'Tienda de guitarras e instrumentos musicales en Argentina. Stock real, asesoramiento profesional y atención personalizada.',
-    url: absoluteUrl('/'),
-    type: 'website',
+      "Tienda de guitarras e instrumentos musicales en Argentina. Stock real, asesoramiento profesional y atención personalizada.",
+    url: absoluteUrl("/"),
+    type: "website",
   },
-}
+};
 
 export default function Page() {
-  const featuredProducts = getDailyFeaturedProducts()
+  const featuredProducts = getDailyFeaturedProducts();
 
   return (
     <>
@@ -54,5 +54,5 @@ export default function Page() {
       />
       <HomePageContent featuredProducts={featuredProducts} />
     </>
-  )
+  );
 }
